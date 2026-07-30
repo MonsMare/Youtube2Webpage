@@ -1,4 +1,5 @@
 const { app, BrowserWindow, ipcMain, dialog } = require("electron");
+const fs = require("fs");
 const path = require("path");
 const {
   downloadVideo,
@@ -12,12 +13,11 @@ if (require("electron-squirrel-startup")) {
 
 async function handleVideoDownload(url) {
   console.log(url);
-  downloadVideo(url);
-  return "done";
+  return downloadVideo(url);
 }
 async function handleExtractSubtitles() {
   console.log("in extract subtitles");
-  return extractSubtitles("video.en.vtt");
+  return extractSubtitles();
 }
 
 const createWindow = () => {
@@ -53,10 +53,24 @@ app.whenReady().then(() => {
     const result = await handleExtractSubtitles(...args);
     return result;
   });
-  ipcMain.handle("savePage", async (event, ...args) => {
-    BrowserWindow.getAllWindows()
-      .at(0)
-      .webContents.savePage(`/Users/jesse/file.html`, `HTMLComplete`);
+  ipcMain.handle("savePage", async (event, path, html) => {
+    const win = BrowserWindow.getAllWindows()[0];
+    if (!win) {
+      return;
+    }
+    let filePath = path;
+    if (!filePath) {
+      const { canceled, filePath: chosen } = await dialog.showSaveDialog(win, {
+        defaultPath: "youtube-transcript.html",
+        filters: [{ name: "HTML", extensions: ["html"] }],
+      });
+      if (canceled || !chosen) {
+        return;
+      }
+      filePath = chosen;
+    }
+    fs.writeFileSync(filePath, html, "utf8");
+    return filePath;
   });
 
   console.log("Done with setup");

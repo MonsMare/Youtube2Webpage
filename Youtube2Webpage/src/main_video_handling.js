@@ -3,13 +3,13 @@ const os = require("os");
 const path = require("path");
 const process = require("process");
 const { execFileSync } = require("node:child_process");
-import { nativeImage } from "electron";
+const { nativeImage } = require("electron");
 
 let tmpDir;
 let videoFile = "video.webm";
 const appPrefix = "yt2page";
 
-export const downloadVideo = (url) => {
+const downloadVideo = (url) => {
   console.log("Dowloading " + url + " to " + tmpDir);
   process.chdir(tmpDir);
   const args = [
@@ -33,9 +33,16 @@ export const downloadVideo = (url) => {
   return videoFile;
 };
 
-export const extractSubtitles = (filename) => {
+const extractSubtitles = (filename) => {
   process.chdir(tmpDir);
 
+  if (!filename) {
+    const vttFiles = fs.readdirSync(tmpDir).filter((f) => f.endsWith(".vtt"));
+    if (vttFiles.length === 0) {
+      throw new Error("No .vtt subtitle file found in " + tmpDir);
+    }
+    filename = vttFiles[0];
+  }
   console.log("in extract subtitles for " + filename);
   const input = fs.readFileSync(filename, "utf8");
   console.log("Input is ");
@@ -53,7 +60,7 @@ export const extractSubtitles = (filename) => {
   }
 };
 
-export const setupDownloader = () => {
+const setupDownloader = () => {
   try {
     console.log("in setupDownloader");
     tmpDir = path.join(os.tmpdir(), appPrefix);
@@ -144,8 +151,6 @@ function parseVTT(vtt) {
 }
 
 const getThumbnail = (timestamp) => {
-  timestamp.replace(/:/g, "-");
-
   const image = execFileSync("ffmpeg", [
     "-ss",
     timestamp,
@@ -171,3 +176,5 @@ function convertTimestampToSeconds(timestamp) {
   const parts = timestamp.split(/[:.]/).map(parseFloat);
   return parts[0] * 3600 + parts[1] * 60 + parts[2] + parts[3] / 1000;
 }
+
+module.exports = { downloadVideo, extractSubtitles, setupDownloader };

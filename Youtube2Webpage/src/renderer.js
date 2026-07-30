@@ -45,7 +45,8 @@ btn.addEventListener("click", async () => {
 });
 
 saveBtn.addEventListener("click", async () => {
-  await window.electronAPI.savePage();
+  const html = document.documentElement.outerHTML;
+  await window.electronAPI.savePage(null, html);
 });
 
 const extractSubtitlesBtn = document.getElementById("extractSubtitles");
@@ -56,7 +57,7 @@ extractSubtitlesBtn.addEventListener("click", async () => {
   subtitles.forEach((subtitle) => {
     var item = document.createElement("div");
     item.classList.add("subtitle");
-    item.innerHTML = `<img class="thumbnail" src="data:${subtitle.thumbnail}">
+    item.innerHTML = `<img class="thumbnail" src="${subtitle.thumbnail}">
     <span class="caption">${subtitle.line}</span>
     <span class="time">${subtitle.start}</span>
     `;

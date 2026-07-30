@@ -5,7 +5,7 @@ const { contextBridge, ipcRenderer } = require("electron");
 contextBridge.exposeInMainWorld("electronAPI", {
   downloadVideo: (url) => ipcRenderer.invoke("downloadVideo", url),
   extractSubtitles: () => ipcRenderer.invoke("extractSubtitles"),
-  savePage: () => ipcRenderer.invoke("savePage"),
+  savePage: (path, html) => ipcRenderer.invoke("savePage", path, html),
 });
 
 console.log("done with preload");
