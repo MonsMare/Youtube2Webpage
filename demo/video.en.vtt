@@ -1,0 +1,2200 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.120 --> 00:00:02.510 align:start position:0%
+ 
+let's<00:00:00.320><c> see</c><00:00:00.520><c> now</c><00:00:00.719><c> how</c><00:00:00.919><c> we</c><00:00:01.040><c> can</c><00:00:01.280><c> use</c><00:00:01.560><c> reddis</c><00:00:02.320><c> as</c>
+
+00:00:02.510 --> 00:00:02.520 align:start position:0%
+let's see now how we can use reddis as
+ 
+
+00:00:02.520 --> 00:00:04.710 align:start position:0%
+let's see now how we can use reddis as
+our<00:00:02.800><c> memory</c><00:00:03.240><c> database</c><00:00:03.800><c> to</c><00:00:04.120><c> have</c><00:00:04.400><c> our</c>
+
+00:00:04.710 --> 00:00:04.720 align:start position:0%
+our memory database to have our
+ 
+
+00:00:04.720 --> 00:00:07.269 align:start position:0%
+our memory database to have our
+shortterm<00:00:05.319><c> and</c><00:00:05.520><c> long-term</c><00:00:06.080><c> memory</c><00:00:06.680><c> activated</c>
+
+00:00:07.269 --> 00:00:07.279 align:start position:0%
+shortterm and long-term memory activated
+ 
+
+00:00:07.279 --> 00:00:10.950 align:start position:0%
+shortterm and long-term memory activated
+for<00:00:07.520><c> our</c><00:00:08.200><c> agentic</c><00:00:08.840><c> workflows</c><00:00:09.639><c> then</c><00:00:09.880><c> why</c><00:00:10.160><c> R</c><00:00:10.800><c> and</c>
+
+00:00:10.950 --> 00:00:10.960 align:start position:0%
+for our agentic workflows then why R and
+ 
+
+00:00:10.960 --> 00:00:13.230 align:start position:0%
+for our agentic workflows then why R and
+how<00:00:11.120><c> we</c><00:00:11.240><c> can</c><00:00:11.440><c> code</c><00:00:11.759><c> that</c><00:00:11.920><c> in</c><00:00:12.080><c> action</c><00:00:12.840><c> well</c><00:00:13.040><c> just</c>
+
+00:00:13.230 --> 00:00:13.240 align:start position:0%
+how we can code that in action well just
+ 
+
+00:00:13.240 --> 00:00:15.470 align:start position:0%
+how we can code that in action well just
+a<00:00:13.320><c> couple</c><00:00:13.559><c> of</c><00:00:13.719><c> days</c><00:00:13.960><c> ago</c><00:00:14.400><c> langra</c><00:00:15.120><c> did</c><00:00:15.280><c> an</c>
+
+00:00:15.470 --> 00:00:15.480 align:start position:0%
+a couple of days ago langra did an
+ 
+
+00:00:15.480 --> 00:00:18.109 align:start position:0%
+a couple of days ago langra did an
+integration<00:00:16.240><c> with</c><00:00:16.440><c> redus</c><00:00:17.320><c> redis</c><00:00:17.800><c> is</c>
+
+00:00:18.109 --> 00:00:18.119 align:start position:0%
+integration with redus redis is
+ 
+
+00:00:18.119 --> 00:00:20.349 align:start position:0%
+integration with redus redis is
+definitely<00:00:18.560><c> a</c><00:00:18.680><c> wellknown</c><00:00:19.000><c> name</c><00:00:19.439><c> for</c><00:00:19.720><c> inmemory</c>
+
+00:00:20.349 --> 00:00:20.359 align:start position:0%
+definitely a wellknown name for inmemory
+ 
+
+00:00:20.359 --> 00:00:22.429 align:start position:0%
+definitely a wellknown name for inmemory
+based<00:00:20.640><c> database</c><00:00:21.119><c> which</c><00:00:21.240><c> is</c><00:00:21.400><c> pretty</c><00:00:21.720><c> fast</c><00:00:22.279><c> with</c>
+
+00:00:22.429 --> 00:00:22.439 align:start position:0%
+based database which is pretty fast with
+ 
+
+00:00:22.439 --> 00:00:24.550 align:start position:0%
+based database which is pretty fast with
+low<00:00:22.640><c> latency</c><00:00:23.439><c> and</c><00:00:23.560><c> it's</c><00:00:23.720><c> certainly</c><00:00:24.160><c> a</c><00:00:24.320><c> great</c>
+
+00:00:24.550 --> 00:00:24.560 align:start position:0%
+low latency and it's certainly a great
+ 
+
+00:00:24.560 --> 00:00:26.269 align:start position:0%
+low latency and it's certainly a great
+choice<00:00:24.880><c> for</c><00:00:25.039><c> retrieving</c><00:00:25.599><c> information</c><00:00:26.160><c> that</c>
+
+00:00:26.269 --> 00:00:26.279 align:start position:0%
+choice for retrieving information that
+ 
+
+00:00:26.279 --> 00:00:27.910 align:start position:0%
+choice for retrieving information that
+we<00:00:26.400><c> need</c><00:00:26.560><c> low</c><00:00:26.840><c> agency</c><00:00:27.359><c> like</c><00:00:27.560><c> having</c><00:00:27.760><c> a</c>
+
+00:00:27.910 --> 00:00:27.920 align:start position:0%
+we need low agency like having a
+ 
+
+00:00:27.920 --> 00:00:29.470 align:start position:0%
+we need low agency like having a
+longterm<00:00:28.359><c> and</c><00:00:28.519><c> short-term</c><00:00:28.920><c> memory</c><00:00:29.199><c> for</c><00:00:29.359><c> our</c>
+
+00:00:29.470 --> 00:00:29.480 align:start position:0%
+longterm and short-term memory for our
+ 
+
+00:00:29.480 --> 00:00:31.429 align:start position:0%
+longterm and short-term memory for our
+AI<00:00:29.720><c> agent</c><00:00:30.400><c> and</c><00:00:30.560><c> good</c><00:00:30.720><c> news</c><00:00:30.960><c> is</c><00:00:31.080><c> that</c><00:00:31.199><c> you</c><00:00:31.279><c> don't</c>
+
+00:00:31.429 --> 00:00:31.439 align:start position:0%
+AI agent and good news is that you don't
+ 
+
+00:00:31.439 --> 00:00:32.990 align:start position:0%
+AI agent and good news is that you don't
+need<00:00:31.560><c> to</c><00:00:31.759><c> actually</c><00:00:32.000><c> code</c><00:00:32.239><c> that</c><00:00:32.480><c> manually</c>
+
+00:00:32.990 --> 00:00:33.000 align:start position:0%
+need to actually code that manually
+ 
+
+00:00:33.000 --> 00:00:35.069 align:start position:0%
+need to actually code that manually
+because<00:00:33.600><c> langra</c><00:00:34.239><c> just</c><00:00:34.399><c> did</c><00:00:34.600><c> this</c><00:00:34.719><c> for</c><00:00:34.879><c> you</c>
+
+00:00:35.069 --> 00:00:35.079 align:start position:0%
+because langra just did this for you
+ 
+
+00:00:35.079 --> 00:00:38.630 align:start position:0%
+because langra just did this for you
+with<00:00:35.239><c> this</c><00:00:35.760><c> recent</c><00:00:36.760><c> uh</c><00:00:37.559><c> integration</c><00:00:38.280><c> between</c>
+
+00:00:38.630 --> 00:00:38.640 align:start position:0%
+with this recent uh integration between
+ 
+
+00:00:38.640 --> 00:00:41.110 align:start position:0%
+with this recent uh integration between
+these<00:00:38.840><c> two</c><00:00:39.200><c> services</c><00:00:40.200><c> so</c><00:00:40.399><c> before</c><00:00:40.640><c> I</c><00:00:40.719><c> show</c><00:00:40.920><c> you</c>
+
+00:00:41.110 --> 00:00:41.120 align:start position:0%
+these two services so before I show you
+ 
+
+00:00:41.120 --> 00:00:42.630 align:start position:0%
+these two services so before I show you
+the<00:00:41.280><c> package</c><00:00:41.559><c> that</c><00:00:41.680><c> I</c><00:00:41.760><c> use</c><00:00:41.920><c> on</c><00:00:42.079><c> the</c><00:00:42.239><c> code</c><00:00:42.520><c> let</c>
+
+00:00:42.630 --> 00:00:42.640 align:start position:0%
+the package that I use on the code let
+ 
+
+00:00:42.640 --> 00:00:44.229 align:start position:0%
+the package that I use on the code let
+me<00:00:42.879><c> provide</c><00:00:43.200><c> you</c><00:00:43.360><c> walk</c><00:00:43.600><c> through</c><00:00:43.760><c> on</c><00:00:44.039><c> what's</c>
+
+00:00:44.229 --> 00:00:44.239 align:start position:0%
+me provide you walk through on what's
+ 
+
+00:00:44.239 --> 00:00:46.029 align:start position:0%
+me provide you walk through on what's
+the<00:00:44.480><c> main</c><00:00:44.719><c> benefit</c><00:00:45.160><c> here</c><00:00:45.480><c> and</c><00:00:45.600><c> how</c><00:00:45.719><c> we</c><00:00:45.840><c> can</c>
+
+00:00:46.029 --> 00:00:46.039 align:start position:0%
+the main benefit here and how we can
+ 
+
+00:00:46.039 --> 00:00:47.830 align:start position:0%
+the main benefit here and how we can
+enable<00:00:46.399><c> that</c><00:00:46.559><c> integration</c><00:00:47.079><c> in</c><00:00:47.199><c> our</c><00:00:47.399><c> own</c>
+
+00:00:47.830 --> 00:00:47.840 align:start position:0%
+enable that integration in our own
+ 
+
+00:00:47.840 --> 00:00:50.470 align:start position:0%
+enable that integration in our own
+workflows<00:00:48.840><c> well</c><00:00:49.000><c> Lang</c><00:00:49.360><c> graph</c><00:00:49.760><c> if</c><00:00:49.879><c> you</c><00:00:50.239><c> already</c>
+
+00:00:50.470 --> 00:00:50.480 align:start position:0%
+workflows well Lang graph if you already
+ 
+
+00:00:50.480 --> 00:00:52.110 align:start position:0%
+workflows well Lang graph if you already
+know<00:00:50.680><c> I'm</c><00:00:50.840><c> familiar</c><00:00:51.239><c> with</c><00:00:51.559><c> it's</c><00:00:51.680><c> an</c><00:00:51.840><c> open</c>
+
+00:00:52.110 --> 00:00:52.120 align:start position:0%
+know I'm familiar with it's an open
+ 
+
+00:00:52.120 --> 00:00:53.830 align:start position:0%
+know I'm familiar with it's an open
+source<00:00:52.440><c> package</c><00:00:52.840><c> which</c><00:00:52.960><c> is</c><00:00:53.079><c> an</c><00:00:53.280><c> State</c><00:00:53.600><c> full</c>
+
+00:00:53.830 --> 00:00:53.840 align:start position:0%
+source package which is an State full
+ 
+
+00:00:53.840 --> 00:00:56.510 align:start position:0%
+source package which is an State full
+way<00:00:54.160><c> of</c><00:00:54.359><c> using</c><00:00:54.760><c> graph</c><00:00:55.079><c> based</c><00:00:55.440><c> execution</c><00:00:56.280><c> to</c>
+
+00:00:56.510 --> 00:00:56.520 align:start position:0%
+way of using graph based execution to
+ 
+
+00:00:56.520 --> 00:00:58.150 align:start position:0%
+way of using graph based execution to
+create<00:00:56.760><c> your</c><00:00:56.960><c> agenty</c><00:00:57.520><c> workflows</c><00:00:58.039><c> and</c>
+
+00:00:58.150 --> 00:00:58.160 align:start position:0%
+create your agenty workflows and
+ 
+
+00:00:58.160 --> 00:01:00.229 align:start position:0%
+create your agenty workflows and
+leverage<00:00:58.559><c> your</c><00:00:58.640><c> own</c><00:00:58.879><c> language</c><00:00:59.239><c> models</c><00:01:00.039><c> and</c>
+
+00:01:00.229 --> 00:01:00.239 align:start position:0%
+leverage your own language models and
+ 
+
+00:01:00.239 --> 00:01:01.750 align:start position:0%
+leverage your own language models and
+have<00:01:00.399><c> that</c><00:01:00.559><c> workflow</c><00:01:01.000><c> created</c><00:01:01.320><c> for</c><00:01:01.519><c> you</c>
+
+00:01:01.750 --> 00:01:01.760 align:start position:0%
+have that workflow created for you
+ 
+
+00:01:01.760 --> 00:01:03.590 align:start position:0%
+have that workflow created for you
+through<00:01:02.000><c> enabling</c><00:01:02.480><c> any</c><00:01:02.920><c> agent</c><00:01:03.239><c> that</c><00:01:03.359><c> you</c><00:01:03.480><c> have</c>
+
+00:01:03.590 --> 00:01:03.600 align:start position:0%
+through enabling any agent that you have
+ 
+
+00:01:03.600 --> 00:01:05.670 align:start position:0%
+through enabling any agent that you have
+in<00:01:03.680><c> mind</c><00:01:03.879><c> to</c><00:01:04.040><c> design</c><00:01:04.360><c> them</c><00:01:05.000><c> on</c><00:01:05.159><c> the</c><00:01:05.280><c> other</c><00:01:05.479><c> hand</c>
+
+00:01:05.670 --> 00:01:05.680 align:start position:0%
+in mind to design them on the other hand
+ 
+
+00:01:05.680 --> 00:01:07.710 align:start position:0%
+in mind to design them on the other hand
+we<00:01:05.799><c> have</c><00:01:05.960><c> reddis</c><00:01:06.560><c> which</c><00:01:06.680><c> is</c><00:01:06.799><c> a</c><00:01:07.000><c> very</c><00:01:07.439><c> high</c>
+
+00:01:07.710 --> 00:01:07.720 align:start position:0%
+we have reddis which is a very high
+ 
+
+00:01:07.720 --> 00:01:10.310 align:start position:0%
+we have reddis which is a very high
+performance<00:01:08.479><c> memory</c><00:01:08.840><c> based</c><00:01:09.159><c> database</c><00:01:10.080><c> that</c>
+
+00:01:10.310 --> 00:01:10.320 align:start position:0%
+performance memory based database that
+ 
+
+00:01:10.320 --> 00:01:12.590 align:start position:0%
+performance memory based database that
+you<00:01:10.439><c> can</c><00:01:10.799><c> store</c><00:01:11.159><c> data</c><00:01:11.520><c> retrieve</c><00:01:11.920><c> data</c><00:01:12.159><c> in</c><00:01:12.360><c> very</c>
+
+00:01:12.590 --> 00:01:12.600 align:start position:0%
+you can store data retrieve data in very
+ 
+
+00:01:12.600 --> 00:01:14.990 align:start position:0%
+you can store data retrieve data in very
+fast<00:01:12.880><c> Manner</c><00:01:13.439><c> and</c><00:01:13.560><c> it</c><00:01:13.720><c> has</c><00:01:13.920><c> also</c><00:01:14.320><c> Vector</c><00:01:14.640><c> sech</c>
+
+00:01:14.990 --> 00:01:15.000 align:start position:0%
+fast Manner and it has also Vector sech
+ 
+
+00:01:15.000 --> 00:01:17.149 align:start position:0%
+fast Manner and it has also Vector sech
+capabilities<00:01:15.960><c> so</c><00:01:16.280><c> yes</c><00:01:16.439><c> you</c><00:01:16.560><c> know</c><00:01:16.759><c> you</c><00:01:16.920><c> can</c>
+
+00:01:17.149 --> 00:01:17.159 align:start position:0%
+capabilities so yes you know you can
+ 
+
+00:01:17.159 --> 00:01:19.429 align:start position:0%
+capabilities so yes you know you can
+have<00:01:17.400><c> now</c><00:01:17.720><c> similarity</c><00:01:18.280><c> search</c><00:01:18.560><c> enabled</c><00:01:19.119><c> with</c>
+
+00:01:19.429 --> 00:01:19.439 align:start position:0%
+have now similarity search enabled with
+ 
+
+00:01:19.439 --> 00:01:21.749 align:start position:0%
+have now similarity search enabled with
+retrieving<00:01:20.040><c> those</c><00:01:20.280><c> memory</c><00:01:21.079><c> that</c><00:01:21.200><c> we</c><00:01:21.400><c> saving</c>
+
+00:01:21.749 --> 00:01:21.759 align:start position:0%
+retrieving those memory that we saving
+ 
+
+00:01:21.759 --> 00:01:25.510 align:start position:0%
+retrieving those memory that we saving
+in<00:01:21.960><c> reddis</c><00:01:22.759><c> and</c><00:01:22.920><c> it</c><00:01:23.040><c> is</c><00:01:23.240><c> Json</c><00:01:23.680><c> friendly</c><00:01:24.680><c> so</c><00:01:25.360><c> we</c>
+
+00:01:25.510 --> 00:01:25.520 align:start position:0%
+in reddis and it is Json friendly so we
+ 
+
+00:01:25.520 --> 00:01:27.950 align:start position:0%
+in reddis and it is Json friendly so we
+have<00:01:25.720><c> two</c><00:01:26.079><c> type</c><00:01:26.360><c> of</c><00:01:26.600><c> actually</c><00:01:27.079><c> memory</c><00:01:27.600><c> that</c><00:01:27.799><c> we</c>
+
+00:01:27.950 --> 00:01:27.960 align:start position:0%
+have two type of actually memory that we
+ 
+
+00:01:27.960 --> 00:01:30.710 align:start position:0%
+have two type of actually memory that we
+can<00:01:28.640><c> create</c><00:01:29.119><c> for</c><00:01:29.320><c> our</c><00:01:29.560><c> agents</c><00:01:30.000><c> and</c><00:01:30.200><c> store</c><00:01:30.560><c> them</c>
+
+00:01:30.710 --> 00:01:30.720 align:start position:0%
+can create for our agents and store them
+ 
+
+00:01:30.720 --> 00:01:33.630 align:start position:0%
+can create for our agents and store them
+in<00:01:30.880><c> red</c><00:01:31.640><c> the</c><00:01:31.759><c> first</c><00:01:31.960><c> one</c><00:01:32.119><c> is</c><00:01:32.320><c> Threat</c><00:01:32.680><c> Level</c>
+
+00:01:33.630 --> 00:01:33.640 align:start position:0%
+in red the first one is Threat Level
+ 
+
+00:01:33.640 --> 00:01:36.230 align:start position:0%
+in red the first one is Threat Level
+second<00:01:33.920><c> one</c><00:01:34.079><c> is</c><00:01:34.360><c> cross</c><00:01:34.759><c> threat</c><00:01:35.640><c> Threat</c><00:01:35.960><c> Level</c>
+
+00:01:36.230 --> 00:01:36.240 align:start position:0%
+second one is cross threat Threat Level
+ 
+
+00:01:36.240 --> 00:01:37.670 align:start position:0%
+second one is cross threat Threat Level
+is<00:01:36.360><c> about</c><00:01:36.560><c> the</c><00:01:36.640><c> short-term</c><00:01:37.119><c> memory</c><00:01:37.439><c> that</c><00:01:37.560><c> when</c>
+
+00:01:37.670 --> 00:01:37.680 align:start position:0%
+is about the short-term memory that when
+ 
+
+00:01:37.680 --> 00:01:39.109 align:start position:0%
+is about the short-term memory that when
+you<00:01:37.759><c> want</c><00:01:37.920><c> to</c><00:01:38.040><c> store</c><00:01:38.360><c> something</c><00:01:38.720><c> within</c><00:01:38.960><c> the</c>
+
+00:01:39.109 --> 00:01:39.119 align:start position:0%
+you want to store something within the
+ 
+
+00:01:39.119 --> 00:01:40.950 align:start position:0%
+you want to store something within the
+current<00:01:39.439><c> chat</c><00:01:40.000><c> session</c><00:01:40.399><c> that</c><00:01:40.560><c> you</c><00:01:40.680><c> have</c><00:01:40.840><c> with</c>
+
+00:01:40.950 --> 00:01:40.960 align:start position:0%
+current chat session that you have with
+ 
+
+00:01:40.960 --> 00:01:43.670 align:start position:0%
+current chat session that you have with
+the<00:01:41.119><c> user</c><00:01:41.759><c> but</c><00:01:41.880><c> if</c><00:01:42.000><c> you</c><00:01:42.119><c> want</c><00:01:42.280><c> to</c><00:01:43.119><c> keep</c><00:01:43.360><c> some</c><00:01:43.520><c> of</c>
+
+00:01:43.670 --> 00:01:43.680 align:start position:0%
+the user but if you want to keep some of
+ 
+
+00:01:43.680 --> 00:01:45.550 align:start position:0%
+the user but if you want to keep some of
+those<00:01:43.880><c> memory</c><00:01:44.240><c> for</c><00:01:44.479><c> tomorrow</c><00:01:45.000><c> or</c><00:01:45.200><c> another</c>
+
+00:01:45.550 --> 00:01:45.560 align:start position:0%
+those memory for tomorrow or another
+ 
+
+00:01:45.560 --> 00:01:47.350 align:start position:0%
+those memory for tomorrow or another
+time<00:01:45.880><c> and</c><00:01:46.040><c> retrieve</c><00:01:46.479><c> those</c><00:01:46.680><c> information</c><00:01:47.159><c> back</c>
+
+00:01:47.350 --> 00:01:47.360 align:start position:0%
+time and retrieve those information back
+ 
+
+00:01:47.360 --> 00:01:49.230 align:start position:0%
+time and retrieve those information back
+through<00:01:47.600><c> long-term</c><00:01:48.079><c> memory</c><00:01:48.479><c> we</c><00:01:48.640><c> call</c><00:01:48.799><c> it</c>
+
+00:01:49.230 --> 00:01:49.240 align:start position:0%
+through long-term memory we call it
+ 
+
+00:01:49.240 --> 00:01:52.389 align:start position:0%
+through long-term memory we call it
+cross<00:01:49.759><c> thread</c><00:01:50.240><c> memory</c><00:01:51.240><c> let</c><00:01:51.399><c> be</c><00:01:51.560><c> more</c><00:01:51.880><c> specific</c>
+
+00:01:52.389 --> 00:01:52.399 align:start position:0%
+cross thread memory let be more specific
+ 
+
+00:01:52.399 --> 00:01:54.389 align:start position:0%
+cross thread memory let be more specific
+here<00:01:52.840><c> so</c><00:01:53.040><c> short-term</c><00:01:53.479><c> memory</c><00:01:53.759><c> is</c><00:01:53.920><c> for</c><00:01:54.159><c> your</c>
+
+00:01:54.389 --> 00:01:54.399 align:start position:0%
+here so short-term memory is for your
+ 
+
+00:01:54.399 --> 00:01:57.109 align:start position:0%
+here so short-term memory is for your
+current<00:01:54.840><c> working</c><00:01:55.320><c> station</c><00:01:56.200><c> we</c><00:01:56.399><c> have</c><00:01:56.600><c> some</c>
+
+00:01:57.109 --> 00:01:57.119 align:start position:0%
+current working station we have some
+ 
+
+00:01:57.119 --> 00:01:59.270 align:start position:0%
+current working station we have some
+again<00:01:57.320><c> chat</c><00:01:57.759><c> is</c><00:01:57.840><c> just</c><00:01:57.960><c> an</c><00:01:58.119><c> example</c><00:01:58.600><c> an</c><00:01:58.759><c> any</c><00:01:59.119><c> a</c>
+
+00:01:59.270 --> 00:01:59.280 align:start position:0%
+again chat is just an example an any a
+ 
+
+00:01:59.280 --> 00:02:01.789 align:start position:0%
+again chat is just an example an any a
+gentic<00:01:59.920><c> workflow</c><00:02:00.560><c> execution</c><00:02:01.479><c> and</c><00:02:01.600><c> you</c><00:02:01.680><c> want</c>
+
+00:02:01.789 --> 00:02:01.799 align:start position:0%
+gentic workflow execution and you want
+ 
+
+00:02:01.799 --> 00:02:03.709 align:start position:0%
+gentic workflow execution and you want
+to<00:02:01.960><c> make</c><00:02:02.079><c> sure</c><00:02:02.399><c> these</c><00:02:02.680><c> agents</c><00:02:03.119><c> they</c><00:02:03.280><c> know</c><00:02:03.479><c> the</c>
+
+00:02:03.709 --> 00:02:03.719 align:start position:0%
+to make sure these agents they know the
+ 
+
+00:02:03.719 --> 00:02:05.469 align:start position:0%
+to make sure these agents they know the
+current<00:02:04.079><c> state</c><00:02:04.360><c> of</c><00:02:04.479><c> your</c><00:02:04.680><c> work</c><00:02:05.240><c> as</c><00:02:05.360><c> a</c>
+
+00:02:05.469 --> 00:02:05.479 align:start position:0%
+current state of your work as a
+ 
+
+00:02:05.479 --> 00:02:07.630 align:start position:0%
+current state of your work as a
+shortterm<00:02:05.960><c> memory</c><00:02:06.520><c> radies</c><00:02:06.960><c> can</c><00:02:07.119><c> support</c><00:02:07.479><c> that</c>
+
+00:02:07.630 --> 00:02:07.640 align:start position:0%
+shortterm memory radies can support that
+ 
+
+00:02:07.640 --> 00:02:10.669 align:start position:0%
+shortterm memory radies can support that
+through<00:02:08.000><c> something</c><00:02:08.319><c> called</c><00:02:08.840><c> red</c><00:02:09.520><c> saver</c><00:02:10.520><c> but</c>
+
+00:02:10.669 --> 00:02:10.679 align:start position:0%
+through something called red saver but
+ 
+
+00:02:10.679 --> 00:02:12.710 align:start position:0%
+through something called red saver but
+on<00:02:10.800><c> the</c><00:02:10.879><c> other</c><00:02:11.120><c> hand</c><00:02:11.280><c> for</c><00:02:11.520><c> long-term</c><00:02:12.080><c> memory</c>
+
+00:02:12.710 --> 00:02:12.720 align:start position:0%
+on the other hand for long-term memory
+ 
+
+00:02:12.720 --> 00:02:14.710 align:start position:0%
+on the other hand for long-term memory
+you<00:02:12.840><c> can</c><00:02:13.160><c> actually</c><00:02:13.560><c> have</c><00:02:13.800><c> this</c><00:02:14.000><c> enabled</c><00:02:14.560><c> as</c>
+
+00:02:14.710 --> 00:02:14.720 align:start position:0%
+you can actually have this enabled as
+ 
+
+00:02:14.720 --> 00:02:17.350 align:start position:0%
+you can actually have this enabled as
+well<00:02:15.319><c> for</c><00:02:15.879><c> ready</c><00:02:16.120><c> to</c><00:02:16.319><c> store</c><00:02:16.599><c> using</c><00:02:16.879><c> ready</c><00:02:17.200><c> to</c>
+
+00:02:17.350 --> 00:02:17.360 align:start position:0%
+well for ready to store using ready to
+ 
+
+00:02:17.360 --> 00:02:19.470 align:start position:0%
+well for ready to store using ready to
+store<00:02:17.800><c> which</c><00:02:18.080><c> goes</c><00:02:18.440><c> beyond</c><00:02:18.920><c> just</c><00:02:19.160><c> your</c>
+
+00:02:19.470 --> 00:02:19.480 align:start position:0%
+store which goes beyond just your
+ 
+
+00:02:19.480 --> 00:02:22.270 align:start position:0%
+store which goes beyond just your
+current<00:02:19.879><c> working</c><00:02:20.400><c> St</c><00:02:20.879><c> session</c><00:02:21.760><c> and</c><00:02:21.879><c> you</c><00:02:22.040><c> can</c>
+
+00:02:22.270 --> 00:02:22.280 align:start position:0%
+current working St session and you can
+ 
+
+00:02:22.280 --> 00:02:23.750 align:start position:0%
+current working St session and you can
+have<00:02:22.440><c> your</c><00:02:22.640><c> memory</c><00:02:23.000><c> long-term</c><00:02:23.440><c> memory</c>
+
+00:02:23.750 --> 00:02:23.760 align:start position:0%
+have your memory long-term memory
+ 
+
+00:02:23.760 --> 00:02:26.229 align:start position:0%
+have your memory long-term memory
+retrieved<00:02:24.760><c> even</c><00:02:25.200><c> after</c><00:02:25.680><c> finishing</c><00:02:26.040><c> the</c>
+
+00:02:26.229 --> 00:02:26.239 align:start position:0%
+retrieved even after finishing the
+ 
+
+00:02:26.239 --> 00:02:27.990 align:start position:0%
+retrieved even after finishing the
+session<00:02:26.560><c> and</c><00:02:26.720><c> utilizing</c><00:02:27.280><c> that</c><00:02:27.519><c> again</c><00:02:27.720><c> for</c>
+
+00:02:27.990 --> 00:02:28.000 align:start position:0%
+session and utilizing that again for
+ 
+
+00:02:28.000 --> 00:02:30.750 align:start position:0%
+session and utilizing that again for
+futuristic<00:02:28.720><c> session</c><00:02:30.040><c> so</c><00:02:30.239><c> to</c><00:02:30.360><c> give</c><00:02:30.480><c> you</c><00:02:30.599><c> an</c>
+
+00:02:30.750 --> 00:02:30.760 align:start position:0%
+futuristic session so to give you an
+ 
+
+00:02:30.760 --> 00:02:32.630 align:start position:0%
+futuristic session so to give you an
+example<00:02:31.280><c> here</c><00:02:31.519><c> let's</c><00:02:31.720><c> say</c><00:02:32.000><c> I</c><00:02:32.080><c> want</c><00:02:32.239><c> to</c><00:02:32.360><c> say</c><00:02:32.519><c> to</c>
+
+00:02:32.630 --> 00:02:32.640 align:start position:0%
+example here let's say I want to say to
+ 
+
+00:02:32.640 --> 00:02:35.270 align:start position:0%
+example here let's say I want to say to
+my<00:02:32.760><c> chat</c><00:02:33.040><c> but</c><00:02:33.280><c> my</c><00:02:33.400><c> name</c><00:02:33.560><c> is</c><00:02:33.760><c> Bob</c><00:02:34.760><c> and</c><00:02:34.959><c> agents</c>
+
+00:02:35.270 --> 00:02:35.280 align:start position:0%
+my chat but my name is Bob and agents
+ 
+
+00:02:35.280 --> 00:02:37.190 align:start position:0%
+my chat but my name is Bob and agents
+say<00:02:35.480><c> that</c><00:02:35.599><c> I</c><00:02:35.720><c> we</c><00:02:35.879><c> remember</c><00:02:36.280><c> that</c><00:02:36.720><c> so</c><00:02:37.000><c> with</c>
+
+00:02:37.190 --> 00:02:37.200 align:start position:0%
+say that I we remember that so with
+ 
+
+00:02:37.200 --> 00:02:39.990 align:start position:0%
+say that I we remember that so with
+ready<00:02:38.000><c> saver</c><00:02:39.000><c> which</c><00:02:39.159><c> I</c><00:02:39.360><c> actually</c><00:02:39.800><c> just</c>
+
+00:02:39.990 --> 00:02:40.000 align:start position:0%
+ready saver which I actually just
+ 
+
+00:02:40.000 --> 00:02:42.110 align:start position:0%
+ready saver which I actually just
+mentioned<00:02:40.480><c> that</c><00:02:40.760><c> Here</c><00:02:40.959><c> For</c><00:02:41.239><c> Thread</c><00:02:41.599><c> level</c>
+
+00:02:42.110 --> 00:02:42.120 align:start position:0%
+mentioned that Here For Thread level
+ 
+
+00:02:42.120 --> 00:02:44.350 align:start position:0%
+mentioned that Here For Thread level
+with<00:02:42.319><c> this</c><00:02:42.519><c> current</c><00:02:42.840><c> chat</c><00:02:43.239><c> session</c><00:02:43.959><c> it</c><00:02:44.120><c> will</c>
+
+00:02:44.350 --> 00:02:44.360 align:start position:0%
+with this current chat session it will
+ 
+
+00:02:44.360 --> 00:02:46.390 align:start position:0%
+with this current chat session it will
+remember<00:02:44.800><c> that</c><00:02:44.959><c> my</c><00:02:45.120><c> name</c><00:02:45.280><c> is</c><00:02:45.440><c> Bob</c><00:02:45.879><c> because</c><00:02:46.280><c> it</c>
+
+00:02:46.390 --> 00:02:46.400 align:start position:0%
+remember that my name is Bob because it
+ 
+
+00:02:46.400 --> 00:02:49.630 align:start position:0%
+remember that my name is Bob because it
+is<00:02:46.760><c> saved</c><00:02:47.760><c> now</c><00:02:48.080><c> if</c><00:02:48.200><c> I</c><00:02:48.319><c> want</c><00:02:48.480><c> to</c><00:02:48.680><c> start</c><00:02:49.280><c> this</c>
+
+00:02:49.630 --> 00:02:49.640 align:start position:0%
+is saved now if I want to start this
+ 
+
+00:02:49.640 --> 00:02:52.229 align:start position:0%
+is saved now if I want to start this
+this<00:02:49.840><c> next</c><00:02:50.120><c> threat</c><00:02:50.800><c> and</c><00:02:51.040><c> saying</c><00:02:51.360><c> that</c><00:02:52.000><c> what's</c>
+
+00:02:52.229 --> 00:02:52.239 align:start position:0%
+this next threat and saying that what's
+ 
+
+00:02:52.239 --> 00:02:54.589 align:start position:0%
+this next threat and saying that what's
+my<00:02:52.440><c> name</c><00:02:52.760><c> the</c><00:02:52.879><c> agent</c><00:02:53.159><c> knows</c><00:02:53.599><c> kind</c><00:02:53.760><c> of</c><00:02:53.920><c> say</c><00:02:54.159><c> that</c>
+
+00:02:54.589 --> 00:02:54.599 align:start position:0%
+my name the agent knows kind of say that
+ 
+
+00:02:54.599 --> 00:02:57.110 align:start position:0%
+my name the agent knows kind of say that
+your<00:02:54.800><c> name</c><00:02:55.040><c> is</c><00:02:55.560><c> Bob</c><00:02:56.200><c> so</c><00:02:56.440><c> this</c><00:02:56.519><c> is</c><00:02:56.720><c> technically</c>
+
+00:02:57.110 --> 00:02:57.120 align:start position:0%
+your name is Bob so this is technically
+ 
+
+00:02:57.120 --> 00:02:59.830 align:start position:0%
+your name is Bob so this is technically
+a<00:02:57.360><c> very</c><00:02:57.920><c> vanilla</c><00:02:58.440><c> example</c><00:02:58.879><c> of</c><00:02:59.319><c> what</c><00:02:59.480><c> is</c><00:02:59.599><c> me</c>
+
+00:02:59.830 --> 00:02:59.840 align:start position:0%
+a very vanilla example of what is me
+ 
+
+00:02:59.840 --> 00:03:01.670 align:start position:0%
+a very vanilla example of what is me
+memory<00:03:00.120><c> here</c><00:03:00.280><c> because</c><00:03:00.519><c> language</c><00:03:00.840><c> model</c><00:03:01.159><c> API</c>
+
+00:03:01.670 --> 00:03:01.680 align:start position:0%
+memory here because language model API
+ 
+
+00:03:01.680 --> 00:03:03.710 align:start position:0%
+memory here because language model API
+by<00:03:01.800><c> itself</c><00:03:02.239><c> they're</c><00:03:02.480><c> stateless</c><00:03:03.239><c> they</c><00:03:03.360><c> have</c><00:03:03.519><c> no</c>
+
+00:03:03.710 --> 00:03:03.720 align:start position:0%
+by itself they're stateless they have no
+ 
+
+00:03:03.720 --> 00:03:05.589 align:start position:0%
+by itself they're stateless they have no
+clue<00:03:03.959><c> if</c><00:03:04.040><c> you</c><00:03:04.159><c> ask</c><00:03:04.360><c> a</c><00:03:04.519><c> second</c><00:03:04.920><c> question</c><00:03:05.480><c> what</c>
+
+00:03:05.589 --> 00:03:05.599 align:start position:0%
+clue if you ask a second question what
+ 
+
+00:03:05.599 --> 00:03:07.789 align:start position:0%
+clue if you ask a second question what
+was<00:03:05.799><c> your</c><00:03:06.000><c> previous</c><00:03:06.360><c> question</c><00:03:07.120><c> unless</c><00:03:07.519><c> you</c>
+
+00:03:07.789 --> 00:03:07.799 align:start position:0%
+was your previous question unless you
+ 
+
+00:03:07.799 --> 00:03:10.110 align:start position:0%
+was your previous question unless you
+enable<00:03:08.239><c> that</c><00:03:08.560><c> memory</c><00:03:09.040><c> store</c><00:03:09.400><c> for</c><00:03:09.640><c> both</c>
+
+00:03:10.110 --> 00:03:10.120 align:start position:0%
+enable that memory store for both
+ 
+
+00:03:10.120 --> 00:03:12.350 align:start position:0%
+enable that memory store for both
+longterm<00:03:10.560><c> or</c><00:03:10.680><c> shortterm</c><00:03:11.159><c> as</c><00:03:11.319><c> you</c><00:03:11.519><c> as</c><00:03:11.599><c> you</c><00:03:11.760><c> wish</c>
+
+00:03:12.350 --> 00:03:12.360 align:start position:0%
+longterm or shortterm as you as you wish
+ 
+
+00:03:12.360 --> 00:03:14.470 align:start position:0%
+longterm or shortterm as you as you wish
+so<00:03:12.560><c> without</c><00:03:12.879><c> red</c><00:03:13.239><c> memory</c><00:03:13.599><c> here</c><00:03:14.080><c> it</c><00:03:14.200><c> wouldn't</c>
+
+00:03:14.470 --> 00:03:14.480 align:start position:0%
+so without red memory here it wouldn't
+ 
+
+00:03:14.480 --> 00:03:15.869 align:start position:0%
+so without red memory here it wouldn't
+even<00:03:14.720><c> remember</c><00:03:15.120><c> what</c><00:03:15.239><c> was</c><00:03:15.400><c> my</c><00:03:15.519><c> previous</c>
+
+00:03:15.869 --> 00:03:15.879 align:start position:0%
+even remember what was my previous
+ 
+
+00:03:15.879 --> 00:03:17.070 align:start position:0%
+even remember what was my previous
+question<00:03:16.159><c> and</c><00:03:16.319><c> what</c><00:03:16.440><c> was</c><00:03:16.560><c> the</c><00:03:16.680><c> previous</c>
+
+00:03:17.070 --> 00:03:17.080 align:start position:0%
+question and what was the previous
+ 
+
+00:03:17.080 --> 00:03:19.229 align:start position:0%
+question and what was the previous
+answer<00:03:17.799><c> but</c><00:03:18.040><c> red</c><00:03:18.360><c> memory</c><00:03:18.599><c> on</c><00:03:18.680><c> the</c><00:03:18.840><c> right</c><00:03:19.040><c> side</c>
+
+00:03:19.229 --> 00:03:19.239 align:start position:0%
+answer but red memory on the right side
+ 
+
+00:03:19.239 --> 00:03:20.789 align:start position:0%
+answer but red memory on the right side
+it<00:03:19.360><c> would</c><00:03:19.560><c> know</c><00:03:19.760><c> and</c><00:03:19.920><c> it</c><00:03:20.000><c> will</c><00:03:20.200><c> retrieve</c><00:03:20.599><c> that</c>
+
+00:03:20.789 --> 00:03:20.799 align:start position:0%
+it would know and it will retrieve that
+ 
+
+00:03:20.799 --> 00:03:24.030 align:start position:0%
+it would know and it will retrieve that
+information<00:03:21.360><c> back</c><00:03:21.599><c> from</c><00:03:21.959><c> from</c><00:03:22.720><c> database</c><00:03:23.560><c> red</c>
+
+00:03:24.030 --> 00:03:24.040 align:start position:0%
+information back from from database red
+ 
+
+00:03:24.040 --> 00:03:26.229 align:start position:0%
+information back from from database red
+database<00:03:24.720><c> maybe</c><00:03:24.959><c> using</c><00:03:25.200><c> similarity</c><00:03:25.760><c> search</c>
+
+00:03:26.229 --> 00:03:26.239 align:start position:0%
+database maybe using similarity search
+ 
+
+00:03:26.239 --> 00:03:28.869 align:start position:0%
+database maybe using similarity search
+to<00:03:26.440><c> answer</c><00:03:26.680><c> the</c><00:03:27.360><c> question</c><00:03:28.360><c> so</c><00:03:28.560><c> what's</c><00:03:28.720><c> the</c>
+
+00:03:28.869 --> 00:03:28.879 align:start position:0%
+to answer the question so what's the
+ 
+
+00:03:28.879 --> 00:03:31.110 align:start position:0%
+to answer the question so what's the
+benefit<00:03:29.239><c> here</c><00:03:29.360><c> to</c><00:03:29.480><c> rec</c><00:03:30.080><c> well</c><00:03:30.280><c> technically</c>
+
+00:03:31.110 --> 00:03:31.120 align:start position:0%
+benefit here to rec well technically
+ 
+
+00:03:31.120 --> 00:03:33.949 align:start position:0%
+benefit here to rec well technically
+using<00:03:31.519><c> redus</c><00:03:32.519><c> it</c><00:03:32.640><c> is</c><00:03:33.000><c> very</c><00:03:33.360><c> very</c><00:03:33.640><c> highly</c>
+
+00:03:33.949 --> 00:03:33.959 align:start position:0%
+using redus it is very very highly
+ 
+
+00:03:33.959 --> 00:03:36.470 align:start position:0%
+using redus it is very very highly
+performant<00:03:34.760><c> you</c><00:03:34.879><c> can</c><00:03:35.120><c> have</c><00:03:35.319><c> even</c><00:03:35.560><c> latency</c><00:03:36.080><c> of</c>
+
+00:03:36.470 --> 00:03:36.480 align:start position:0%
+performant you can have even latency of
+ 
+
+00:03:36.480 --> 00:03:38.190 align:start position:0%
+performant you can have even latency of
+sub<00:03:36.840><c> milliseconds</c><00:03:37.480><c> like</c><00:03:37.680><c> less</c><00:03:37.879><c> than</c><00:03:38.040><c> 1</c>
+
+00:03:38.190 --> 00:03:38.200 align:start position:0%
+sub milliseconds like less than 1
+ 
+
+00:03:38.200 --> 00:03:39.869 align:start position:0%
+sub milliseconds like less than 1
+millisecond<00:03:38.720><c> to</c><00:03:38.920><c> retrieve</c><00:03:39.280><c> and</c><00:03:39.480><c> interact</c>
+
+00:03:39.869 --> 00:03:39.879 align:start position:0%
+millisecond to retrieve and interact
+ 
+
+00:03:39.879 --> 00:03:42.030 align:start position:0%
+millisecond to retrieve and interact
+with<00:03:40.000><c> this</c><00:03:40.200><c> database</c><00:03:40.760><c> because</c><00:03:41.439><c> it</c><00:03:41.560><c> is</c><00:03:41.760><c> based</c>
+
+00:03:42.030 --> 00:03:42.040 align:start position:0%
+with this database because it is based
+ 
+
+00:03:42.040 --> 00:03:45.390 align:start position:0%
+with this database because it is based
+on<00:03:42.280><c> memory</c><00:03:42.959><c> not</c><00:03:43.319><c> dis</c><00:03:44.280><c> second</c><00:03:44.760><c> it</c><00:03:44.879><c> has</c><00:03:45.080><c> vctor</c>
+
+00:03:45.390 --> 00:03:45.400 align:start position:0%
+on memory not dis second it has vctor
+ 
+
+00:03:45.400 --> 00:03:47.070 align:start position:0%
+on memory not dis second it has vctor
+search<00:03:45.680><c> capability</c><00:03:46.200><c> so</c><00:03:46.319><c> you</c><00:03:46.439><c> can</c><00:03:46.640><c> definitely</c>
+
+00:03:47.070 --> 00:03:47.080 align:start position:0%
+search capability so you can definitely
+ 
+
+00:03:47.080 --> 00:03:48.869 align:start position:0%
+search capability so you can definitely
+have<00:03:47.319><c> semantic</c><00:03:47.840><c> search</c><00:03:48.200><c> to</c><00:03:48.439><c> retrieve</c>
+
+00:03:48.869 --> 00:03:48.879 align:start position:0%
+have semantic search to retrieve
+ 
+
+00:03:48.879 --> 00:03:50.869 align:start position:0%
+have semantic search to retrieve
+information<00:03:49.400><c> back</c><00:03:49.560><c> from</c><00:03:49.720><c> the</c><00:03:49.879><c> database</c><00:03:50.680><c> it's</c>
+
+00:03:50.869 --> 00:03:50.879 align:start position:0%
+information back from the database it's
+ 
+
+00:03:50.879 --> 00:03:52.589 align:start position:0%
+information back from the database it's
+pretty<00:03:51.120><c> scalable</c><00:03:51.879><c> you</c><00:03:52.000><c> can</c><00:03:52.239><c> have</c><00:03:52.400><c> that</c>
+
+00:03:52.589 --> 00:03:52.599 align:start position:0%
+pretty scalable you can have that
+ 
+
+00:03:52.599 --> 00:03:54.509 align:start position:0%
+pretty scalable you can have that
+implemented<00:03:53.159><c> local</c><00:03:53.519><c> in</c><00:03:53.760><c> machine</c><00:03:54.040><c> as</c><00:03:54.159><c> an</c><00:03:54.280><c> open</c>
+
+00:03:54.509 --> 00:03:54.519 align:start position:0%
+implemented local in machine as an open
+ 
+
+00:03:54.519 --> 00:03:56.830 align:start position:0%
+implemented local in machine as an open
+source<00:03:54.760><c> Rus</c><00:03:55.439><c> or</c><00:03:55.599><c> you</c><00:03:55.720><c> can</c><00:03:55.920><c> have</c><00:03:56.200><c> Cloud</c><00:03:56.560><c> version</c>
+
+00:03:56.830 --> 00:03:56.840 align:start position:0%
+source Rus or you can have Cloud version
+ 
+
+00:03:56.840 --> 00:03:58.429 align:start position:0%
+source Rus or you can have Cloud version
+of<00:03:57.040><c> that</c><00:03:57.200><c> which</c><00:03:57.319><c> is</c><00:03:57.439><c> managed</c><00:03:57.799><c> for</c><00:03:57.959><c> you</c><00:03:58.120><c> like</c><00:03:58.239><c> on</c>
+
+00:03:58.429 --> 00:03:58.439 align:start position:0%
+of that which is managed for you like on
+ 
+
+00:03:58.439 --> 00:04:00.509 align:start position:0%
+of that which is managed for you like on
+Google<00:03:58.760><c> gcp</c><00:03:59.280><c> you</c><00:03:59.400><c> can</c><00:03:59.560><c> have</c><00:03:59.959><c> Cloud</c><00:04:00.200><c> memory</c>
+
+00:04:00.509 --> 00:04:00.519 align:start position:0%
+Google gcp you can have Cloud memory
+ 
+
+00:04:00.519 --> 00:04:03.069 align:start position:0%
+Google gcp you can have Cloud memory
+store<00:04:00.840><c> which</c><00:04:00.920><c> is</c><00:04:01.000><c> a</c><00:04:01.120><c> manag</c><00:04:01.480><c> version</c><00:04:01.760><c> of</c><00:04:02.079><c> redus</c>
+
+00:04:03.069 --> 00:04:03.079 align:start position:0%
+store which is a manag version of redus
+ 
+
+00:04:03.079 --> 00:04:04.949 align:start position:0%
+store which is a manag version of redus
+and<00:04:03.319><c> it's</c><00:04:03.519><c> Frey</c><00:04:03.920><c> developer</c><00:04:04.360><c> friendly</c><00:04:04.760><c> it's</c>
+
+00:04:04.949 --> 00:04:04.959 align:start position:0%
+and it's Frey developer friendly it's
+ 
+
+00:04:04.959 --> 00:04:07.030 align:start position:0%
+and it's Frey developer friendly it's
+Json<00:04:05.360><c> friendly</c><00:04:06.000><c> and</c><00:04:06.120><c> you</c><00:04:06.239><c> can</c><00:04:06.519><c> have</c><00:04:06.799><c> the</c>
+
+00:04:07.030 --> 00:04:07.040 align:start position:0%
+Json friendly and you can have the
+ 
+
+00:04:07.040 --> 00:04:09.229 align:start position:0%
+Json friendly and you can have the
+python<00:04:07.400><c> API</c><00:04:07.840><c> integrated</c><00:04:08.280><c> in</c><00:04:08.480><c> workflows</c><00:04:09.120><c> which</c>
+
+00:04:09.229 --> 00:04:09.239 align:start position:0%
+python API integrated in workflows which
+ 
+
+00:04:09.239 --> 00:04:11.830 align:start position:0%
+python API integrated in workflows which
+is<00:04:09.439><c> pretty</c><00:04:09.720><c> easy</c><00:04:10.040><c> and</c><00:04:10.280><c> well</c><00:04:10.560><c> supported</c><00:04:11.079><c> in</c>
+
+00:04:11.830 --> 00:04:11.840 align:start position:0%
+is pretty easy and well supported in
+ 
+
+00:04:11.840 --> 00:04:14.589 align:start position:0%
+is pretty easy and well supported in
+open<00:04:12.079><c> source</c><00:04:12.360><c> Community</c><00:04:12.799><c> as</c><00:04:13.159><c> well</c><00:04:14.159><c> all</c><00:04:14.280><c> right</c>
+
+00:04:14.589 --> 00:04:14.599 align:start position:0%
+open source Community as well all right
+ 
+
+00:04:14.599 --> 00:04:16.469 align:start position:0%
+open source Community as well all right
+so<00:04:14.959><c> to</c><00:04:15.159><c> give</c><00:04:15.280><c> you</c><00:04:15.400><c> a</c><00:04:15.480><c> quick</c><00:04:15.760><c> quot</c><00:04:15.920><c> of</c><00:04:16.040><c> snippets</c>
+
+00:04:16.469 --> 00:04:16.479 align:start position:0%
+so to give you a quick quot of snippets
+ 
+
+00:04:16.479 --> 00:04:17.909 align:start position:0%
+so to give you a quick quot of snippets
+on<00:04:16.639><c> how</c><00:04:16.759><c> we</c><00:04:16.840><c> can</c><00:04:17.040><c> have</c><00:04:17.160><c> for</c><00:04:17.400><c> long-term</c><00:04:17.799><c> and</c>
+
+00:04:17.909 --> 00:04:17.919 align:start position:0%
+on how we can have for long-term and
+ 
+
+00:04:17.919 --> 00:04:19.430 align:start position:0%
+on how we can have for long-term and
+short-term<00:04:18.320><c> memory</c><00:04:18.600><c> for</c><00:04:18.720><c> short-term</c><00:04:19.160><c> memory</c>
+
+00:04:19.430 --> 00:04:19.440 align:start position:0%
+short-term memory for short-term memory
+ 
+
+00:04:19.440 --> 00:04:21.990 align:start position:0%
+short-term memory for short-term memory
+you<00:04:19.519><c> need</c><00:04:19.639><c> to</c><00:04:19.799><c> just</c><00:04:20.000><c> create</c><00:04:20.919><c> a</c><00:04:21.079><c> ready</c><00:04:21.440><c> saver</c><00:04:21.919><c> as</c>
+
+00:04:21.990 --> 00:04:22.000 align:start position:0%
+you need to just create a ready saver as
+ 
+
+00:04:22.000 --> 00:04:25.310 align:start position:0%
+you need to just create a ready saver as
+we<00:04:22.199><c> discussed</c><00:04:22.840><c> with</c><00:04:23.440><c> uh</c><00:04:23.600><c> calling</c><00:04:23.960><c> ready</c><00:04:24.320><c> saver</c>
+
+00:04:25.310 --> 00:04:25.320 align:start position:0%
+we discussed with uh calling ready saver
+ 
+
+00:04:25.320 --> 00:04:27.629 align:start position:0%
+we discussed with uh calling ready saver
+from<00:04:25.759><c> langra</c><00:04:26.440><c> checkpoint</c><00:04:26.880><c> R</c><00:04:27.280><c> which</c><00:04:27.360><c> is</c><00:04:27.440><c> the</c>
+
+00:04:27.629 --> 00:04:27.639 align:start position:0%
+from langra checkpoint R which is the
+ 
+
+00:04:27.639 --> 00:04:29.749 align:start position:0%
+from langra checkpoint R which is the
+package<00:04:27.919><c> we</c><00:04:28.120><c> discussed</c><00:04:29.000><c> as</c><00:04:29.080><c> you</c><00:04:29.199><c> can</c><00:04:29.320><c> see</c><00:04:29.560><c> here</c>
+
+00:04:29.749 --> 00:04:29.759 align:start position:0%
+package we discussed as you can see here
+ 
+
+00:04:29.759 --> 00:04:33.670 align:start position:0%
+package we discussed as you can see here
+here<00:04:30.400><c> I</c><00:04:30.520><c> can</c><00:04:30.960><c> add</c><00:04:31.320><c> that</c><00:04:32.000><c> checkpoint</c><00:04:33.000><c> within</c><00:04:33.360><c> my</c>
+
+00:04:33.670 --> 00:04:33.680 align:start position:0%
+here I can add that checkpoint within my
+ 
+
+00:04:33.680 --> 00:04:35.469 align:start position:0%
+here I can add that checkpoint within my
+agent<00:04:34.039><c> that</c><00:04:34.160><c> I'm</c><00:04:34.280><c> creating</c><00:04:34.600><c> here</c><00:04:34.880><c> react</c><00:04:35.199><c> agent</c>
+
+00:04:35.469 --> 00:04:35.479 align:start position:0%
+agent that I'm creating here react agent
+ 
+
+00:04:35.479 --> 00:04:38.270 align:start position:0%
+agent that I'm creating here react agent
+using<00:04:35.759><c> Lang</c><00:04:36.120><c> graph</c><00:04:36.960><c> and</c><00:04:37.199><c> then</c><00:04:37.720><c> with</c><00:04:37.919><c> having</c><00:04:38.120><c> a</c>
+
+00:04:38.270 --> 00:04:38.280 align:start position:0%
+using Lang graph and then with having a
+ 
+
+00:04:38.280 --> 00:04:40.189 align:start position:0%
+using Lang graph and then with having a
+config<00:04:38.680><c> file</c><00:04:39.039><c> which</c><00:04:39.160><c> is</c><00:04:39.320><c> just</c><00:04:39.440><c> a</c><00:04:39.639><c> username</c>
+
+00:04:40.189 --> 00:04:40.199 align:start position:0%
+config file which is just a username
+ 
+
+00:04:40.199 --> 00:04:41.629 align:start position:0%
+config file which is just a username
+here<00:04:40.400><c> which</c><00:04:40.600><c> going</c><00:04:40.720><c> to</c><00:04:40.840><c> be</c><00:04:40.960><c> the</c><00:04:41.120><c> ID</c><00:04:41.400><c> that</c><00:04:41.520><c> I</c>
+
+00:04:41.629 --> 00:04:41.639 align:start position:0%
+here which going to be the ID that I
+ 
+
+00:04:41.639 --> 00:04:43.189 align:start position:0%
+here which going to be the ID that I
+going<00:04:41.759><c> to</c><00:04:41.880><c> use</c><00:04:42.039><c> to</c><00:04:42.240><c> keep</c><00:04:42.479><c> this</c><00:04:42.680><c> data</c><00:04:42.919><c> of</c><00:04:43.039><c> the</c>
+
+00:04:43.189 --> 00:04:43.199 align:start position:0%
+going to use to keep this data of the
+ 
+
+00:04:43.199 --> 00:04:45.830 align:start position:0%
+going to use to keep this data of the
+chat<00:04:43.960><c> it</c><00:04:44.080><c> will</c><00:04:44.280><c> know</c><00:04:44.560><c> that</c><00:04:44.720><c> shter</c><00:04:45.160><c> memory</c>
+
+00:04:45.830 --> 00:04:45.840 align:start position:0%
+chat it will know that shter memory
+ 
+
+00:04:45.840 --> 00:04:48.070 align:start position:0%
+chat it will know that shter memory
+interactions<00:04:46.840><c> now</c><00:04:47.000><c> for</c><00:04:47.280><c> long</c><00:04:47.520><c> term</c><00:04:47.840><c> very</c>
+
+00:04:48.070 --> 00:04:48.080 align:start position:0%
+interactions now for long term very
+ 
+
+00:04:48.080 --> 00:04:50.029 align:start position:0%
+interactions now for long term very
+similar<00:04:48.440><c> I</c><00:04:48.520><c> just</c><00:04:48.639><c> need</c><00:04:48.759><c> to</c><00:04:49.000><c> enable</c><00:04:49.479><c> a</c><00:04:49.639><c> name</c>
+
+00:04:50.029 --> 00:04:50.039 align:start position:0%
+similar I just need to enable a name
+ 
+
+00:04:50.039 --> 00:04:52.150 align:start position:0%
+similar I just need to enable a name
+space<00:04:50.400><c> for</c><00:04:50.639><c> the</c><00:04:50.800><c> memory</c><00:04:51.360><c> which</c><00:04:51.479><c> is</c><00:04:51.639><c> here</c><00:04:51.840><c> user</c>
+
+00:04:52.150 --> 00:04:52.160 align:start position:0%
+space for the memory which is here user
+ 
+
+00:04:52.160 --> 00:04:54.749 align:start position:0%
+space for the memory which is here user
+one<00:04:52.360><c> 123</c><00:04:53.360><c> and</c><00:04:53.520><c> the</c><00:04:53.680><c> username</c><00:04:54.080><c> is</c><00:04:54.240><c> Bob</c><00:04:54.520><c> so</c><00:04:54.680><c> it</c>
+
+00:04:54.749 --> 00:04:54.759 align:start position:0%
+one 123 and the username is Bob so it
+ 
+
+00:04:54.759 --> 00:04:56.870 align:start position:0%
+one 123 and the username is Bob so it
+will<00:04:54.919><c> know</c><00:04:55.120><c> even</c><00:04:55.320><c> for</c><00:04:55.560><c> future</c><00:04:55.960><c> interactions</c>
+
+00:04:56.870 --> 00:04:56.880 align:start position:0%
+will know even for future interactions
+ 
+
+00:04:56.880 --> 00:04:59.150 align:start position:0%
+will know even for future interactions
+even<00:04:57.080><c> for</c><00:04:57.320><c> long-term</c><00:04:57.840><c> memory</c><00:04:58.720><c> that</c><00:04:59.000><c> that</c>
+
+00:04:59.150 --> 00:04:59.160 align:start position:0%
+even for long-term memory that that
+ 
+
+00:04:59.160 --> 00:05:01.350 align:start position:0%
+even for long-term memory that that
+username<00:04:59.840><c> was</c>
+
+00:05:01.350 --> 00:05:01.360 align:start position:0%
+username was
+ 
+
+00:05:01.360 --> 00:05:04.430 align:start position:0%
+username was
+raw<00:05:02.360><c> all</c><00:05:02.520><c> right</c><00:05:02.840><c> so</c><00:05:03.320><c> let</c><00:05:03.479><c> me</c><00:05:03.759><c> go</c><00:05:03.960><c> and</c><00:05:04.120><c> show</c><00:05:04.320><c> you</c>
+
+00:05:04.430 --> 00:05:04.440 align:start position:0%
+raw all right so let me go and show you
+ 
+
+00:05:04.440 --> 00:05:06.590 align:start position:0%
+raw all right so let me go and show you
+a<00:05:04.600><c> quick</c><00:05:04.840><c> code</c><00:05:05.240><c> example</c><00:05:05.759><c> that</c><00:05:05.960><c> how</c><00:05:06.080><c> I</c><00:05:06.199><c> enable</c>
+
+00:05:06.590 --> 00:05:06.600 align:start position:0%
+a quick code example that how I enable
+ 
+
+00:05:06.600 --> 00:05:09.270 align:start position:0%
+a quick code example that how I enable
+that<00:05:06.840><c> so</c><00:05:07.039><c> here's</c><00:05:07.240><c> a</c><00:05:07.360><c> Google</c><00:05:07.680><c> collab</c><00:05:08.000><c> I</c><00:05:08.160><c> did</c><00:05:09.080><c> and</c>
+
+00:05:09.270 --> 00:05:09.280 align:start position:0%
+that so here's a Google collab I did and
+ 
+
+00:05:09.280 --> 00:05:10.830 align:start position:0%
+that so here's a Google collab I did and
+as<00:05:09.360><c> you</c><00:05:09.520><c> see</c><00:05:09.960><c> the</c><00:05:10.080><c> main</c><00:05:10.360><c> package</c><00:05:10.639><c> that</c><00:05:10.759><c> I</c>
+
+00:05:10.830 --> 00:05:10.840 align:start position:0%
+as you see the main package that I
+ 
+
+00:05:10.840 --> 00:05:13.110 align:start position:0%
+as you see the main package that I
+install<00:05:11.199><c> is</c><00:05:11.320><c> langra</c><00:05:11.759><c> Che</c><00:05:11.960><c> mores</c><00:05:12.800><c> you</c><00:05:12.919><c> can</c>
+
+00:05:13.110 --> 00:05:13.120 align:start position:0%
+install is langra Che mores you can
+ 
+
+00:05:13.120 --> 00:05:14.629 align:start position:0%
+install is langra Che mores you can
+certainly<00:05:13.520><c> have</c><00:05:13.680><c> some</c><00:05:13.840><c> other</c><00:05:14.080><c> packages</c>
+
+00:05:14.629 --> 00:05:14.639 align:start position:0%
+certainly have some other packages
+ 
+
+00:05:14.639 --> 00:05:16.270 align:start position:0%
+certainly have some other packages
+installed<00:05:15.080><c> based</c><00:05:15.280><c> on</c><00:05:15.440><c> your</c><00:05:15.680><c> type</c><00:05:15.840><c> of</c><00:05:15.960><c> agent</c>
+
+00:05:16.270 --> 00:05:16.280 align:start position:0%
+installed based on your type of agent
+ 
+
+00:05:16.280 --> 00:05:18.870 align:start position:0%
+installed based on your type of agent
+that<00:05:16.400><c> you're</c><00:05:16.600><c> working</c><00:05:16.880><c> and</c><00:05:17.280><c> creating</c><00:05:18.280><c> here</c>
+
+00:05:18.870 --> 00:05:18.880 align:start position:0%
+that you're working and creating here
+ 
+
+00:05:18.880 --> 00:05:20.590 align:start position:0%
+that you're working and creating here
+your<00:05:19.199><c> choice</c><00:05:19.479><c> of</c><00:05:19.639><c> language</c><00:05:19.960><c> model</c><00:05:20.199><c> will</c><00:05:20.360><c> be</c><00:05:20.479><c> in</c>
+
+00:05:20.590 --> 00:05:20.600 align:start position:0%
+your choice of language model will be in
+ 
+
+00:05:20.600 --> 00:05:23.150 align:start position:0%
+your choice of language model will be in
+placed<00:05:20.919><c> mine</c><00:05:21.160><c> for</c><00:05:21.440><c> example</c><00:05:22.000><c> here</c><00:05:22.240><c> is</c><00:05:22.759><c> cloud</c>
+
+00:05:23.150 --> 00:05:23.160 align:start position:0%
+placed mine for example here is cloud
+ 
+
+00:05:23.160 --> 00:05:25.070 align:start position:0%
+placed mine for example here is cloud
+model<00:05:23.520><c> from</c><00:05:23.800><c> anthropic</c><00:05:24.280><c> API</c><00:05:24.639><c> key</c><00:05:24.840><c> which</c><00:05:24.960><c> I</c>
+
+00:05:25.070 --> 00:05:25.080 align:start position:0%
+model from anthropic API key which I
+ 
+
+00:05:25.080 --> 00:05:27.990 align:start position:0%
+model from anthropic API key which I
+added<00:05:25.479><c> here</c><00:05:26.280><c> and</c><00:05:26.400><c> here's</c><00:05:26.639><c> my</c><00:05:26.800><c> model</c><00:05:27.639><c> and</c><00:05:27.800><c> then</c>
+
+00:05:27.990 --> 00:05:28.000 align:start position:0%
+added here and here's my model and then
+ 
+
+00:05:28.000 --> 00:05:30.510 align:start position:0%
+added here and here's my model and then
+here<00:05:28.240><c> I'm</c><00:05:28.520><c> going</c><00:05:28.680><c> to</c><00:05:28.919><c> create</c><00:05:29.240><c> a</c><00:05:29.840><c> act</c><00:05:30.000><c> agent</c><00:05:30.319><c> for</c>
+
+00:05:30.510 --> 00:05:30.520 align:start position:0%
+here I'm going to create a act agent for
+ 
+
+00:05:30.520 --> 00:05:32.469 align:start position:0%
+here I'm going to create a act agent for
+short-term<00:05:31.120><c> memory</c><00:05:31.800><c> that</c><00:05:32.000><c> going</c><00:05:32.080><c> to</c><00:05:32.199><c> have</c><00:05:32.319><c> a</c>
+
+00:05:32.469 --> 00:05:32.479 align:start position:0%
+short-term memory that going to have a
+ 
+
+00:05:32.479 --> 00:05:35.469 align:start position:0%
+short-term memory that going to have a
+tool<00:05:32.759><c> for</c><00:05:33.000><c> calling</c><00:05:33.400><c> veret</c><00:05:33.759><c> data</c><00:05:34.560><c> here</c><00:05:35.039><c> assume</c>
+
+00:05:35.469 --> 00:05:35.479 align:start position:0%
+tool for calling veret data here assume
+ 
+
+00:05:35.479 --> 00:05:37.909 align:start position:0%
+tool for calling veret data here assume
+that<00:05:35.639><c> this</c><00:05:35.759><c> going</c><00:05:35.880><c> to</c><00:05:35.960><c> be</c><00:05:36.120><c> veret</c><00:05:36.479><c> API</c><00:05:36.960><c> to</c><00:05:37.680><c> fetch</c>
+
+00:05:37.909 --> 00:05:37.919 align:start position:0%
+that this going to be veret API to fetch
+ 
+
+00:05:37.919 --> 00:05:39.870 align:start position:0%
+that this going to be veret API to fetch
+the<00:05:38.080><c> V</c><00:05:38.479><c> of</c><00:05:38.639><c> the</c><00:05:38.759><c> city</c><00:05:39.120><c> that</c><00:05:39.240><c> I'm</c><00:05:39.400><c> asking</c><00:05:39.680><c> from</c>
+
+00:05:39.870 --> 00:05:39.880 align:start position:0%
+the V of the city that I'm asking from
+ 
+
+00:05:39.880 --> 00:05:41.710 align:start position:0%
+the V of the city that I'm asking from
+the<00:05:40.000><c> agent</c><00:05:40.400><c> here</c><00:05:40.560><c> I</c><00:05:40.680><c> hardcoded</c><00:05:41.319><c> that</c><00:05:41.479><c> to</c><00:05:41.600><c> give</c>
+
+00:05:41.710 --> 00:05:41.720 align:start position:0%
+the agent here I hardcoded that to give
+ 
+
+00:05:41.720 --> 00:05:44.430 align:start position:0%
+the agent here I hardcoded that to give
+you<00:05:41.840><c> an</c><00:05:42.319><c> example</c><00:05:43.319><c> and</c><00:05:43.520><c> then</c><00:05:43.840><c> for</c><00:05:44.039><c> connecting</c>
+
+00:05:44.430 --> 00:05:44.440 align:start position:0%
+you an example and then for connecting
+ 
+
+00:05:44.440 --> 00:05:47.629 align:start position:0%
+you an example and then for connecting
+to<00:05:44.560><c> my</c><00:05:44.720><c> R</c><00:05:45.120><c> this</c><00:05:45.199><c> can</c><00:05:45.360><c> be</c><00:05:45.479><c> your</c><00:05:45.720><c> local</c><00:05:46.280><c> server</c><00:05:47.280><c> or</c>
+
+00:05:47.629 --> 00:05:47.639 align:start position:0%
+to my R this can be your local server or
+ 
+
+00:05:47.639 --> 00:05:49.510 align:start position:0%
+to my R this can be your local server or
+here<00:05:48.000><c> a</c><00:05:48.160><c> manage</c><00:05:48.520><c> version</c><00:05:48.759><c> of</c><00:05:48.919><c> that</c><00:05:49.240><c> cloud</c>
+
+00:05:49.510 --> 00:05:49.520 align:start position:0%
+here a manage version of that cloud
+ 
+
+00:05:49.520 --> 00:05:52.110 align:start position:0%
+here a manage version of that cloud
+which<00:05:49.680><c> is</c><00:05:50.039><c> what</c><00:05:50.199><c> I'm</c><00:05:50.440><c> using</c><00:05:50.840><c> definitely</c><00:05:51.319><c> here</c>
+
+00:05:52.110 --> 00:05:52.120 align:start position:0%
+which is what I'm using definitely here
+ 
+
+00:05:52.120 --> 00:05:53.670 align:start position:0%
+which is what I'm using definitely here
+and<00:05:52.280><c> then</c><00:05:52.400><c> we</c><00:05:52.560><c> just</c><00:05:52.720><c> enabling</c><00:05:53.199><c> that</c><00:05:53.319><c> as</c><00:05:53.440><c> a</c>
+
+00:05:53.670 --> 00:05:53.680 align:start position:0%
+and then we just enabling that as a
+ 
+
+00:05:53.680 --> 00:05:55.790 align:start position:0%
+and then we just enabling that as a
+showed<00:05:53.880><c> you</c><00:05:54.080><c> in</c><00:05:54.280><c> the</c><00:05:54.840><c> in</c><00:05:54.960><c> the</c><00:05:55.080><c> Cod</c><00:05:55.400><c> Snippets</c>
+
+00:05:55.790 --> 00:05:55.800 align:start position:0%
+showed you in the in the Cod Snippets
+ 
+
+00:05:55.800 --> 00:05:57.029 align:start position:0%
+showed you in the in the Cod Snippets
+you<00:05:55.919><c> need</c><00:05:56.080><c> to</c><00:05:56.280><c> just</c><00:05:56.479><c> have</c><00:05:56.639><c> that</c><00:05:56.800><c> as</c><00:05:56.880><c> a</c>
+
+00:05:57.029 --> 00:05:57.039 align:start position:0%
+you need to just have that as a
+ 
+
+00:05:57.039 --> 00:05:59.950 align:start position:0%
+you need to just have that as a
+checkpoint<00:05:57.680><c> added</c><00:05:57.960><c> to</c><00:05:58.120><c> your</c><00:05:58.319><c> react</c><00:05:58.720><c> agent</c><00:05:59.639><c> so</c>
+
+00:05:59.950 --> 00:05:59.960 align:start position:0%
+checkpoint added to your react agent so
+ 
+
+00:05:59.960 --> 00:06:01.870 align:start position:0%
+checkpoint added to your react agent so
+now<00:06:00.199><c> if</c><00:06:00.319><c> I</c><00:06:00.479><c> going</c><00:06:00.600><c> to</c><00:06:00.800><c> ask</c><00:06:01.199><c> what's</c><00:06:01.440><c> the</c><00:06:01.560><c> ver</c><00:06:01.800><c> in</c>
+
+00:06:01.870 --> 00:06:01.880 align:start position:0%
+now if I going to ask what's the ver in
+ 
+
+00:06:01.880 --> 00:06:05.070 align:start position:0%
+now if I going to ask what's the ver in
+New<00:06:02.000><c> York</c><00:06:02.199><c> City</c><00:06:03.000><c> for</c><00:06:03.520><c> the</c><00:06:03.720><c> current</c><00:06:04.080><c> thread</c><00:06:04.479><c> ID</c>
+
+00:06:05.070 --> 00:06:05.080 align:start position:0%
+New York City for the current thread ID
+ 
+
+00:06:05.080 --> 00:06:08.150 align:start position:0%
+New York City for the current thread ID
+which<00:06:05.199><c> is</c><00:06:05.479><c> ID</c><00:06:05.720><c> number</c><00:06:06.039><c> one</c><00:06:07.039><c> it</c><00:06:07.160><c> would</c><00:06:07.319><c> say</c><00:06:07.720><c> that</c>
+
+00:06:08.150 --> 00:06:08.160 align:start position:0%
+which is ID number one it would say that
+ 
+
+00:06:08.160 --> 00:06:11.749 align:start position:0%
+which is ID number one it would say that
+for<00:06:08.759><c> NYC</c><00:06:09.759><c> the</c><00:06:10.000><c> better</c><00:06:10.280><c> NC</c><00:06:10.720><c> might</c><00:06:10.919><c> be</c><00:06:11.160><c> cloudy</c>
+
+00:06:11.749 --> 00:06:11.759 align:start position:0%
+for NYC the better NC might be cloudy
+ 
+
+00:06:11.759 --> 00:06:14.350 align:start position:0%
+for NYC the better NC might be cloudy
+because<00:06:12.039><c> I</c><00:06:12.160><c> have</c><00:06:12.319><c> already</c><00:06:12.759><c> specified</c><00:06:13.319><c> that</c>
+
+00:06:14.350 --> 00:06:14.360 align:start position:0%
+because I have already specified that
+ 
+
+00:06:14.360 --> 00:06:17.150 align:start position:0%
+because I have already specified that
+here<00:06:15.360><c> now</c><00:06:15.800><c> if</c><00:06:15.919><c> I</c><00:06:16.080><c> going</c><00:06:16.199><c> to</c><00:06:16.360><c> ask</c><00:06:16.479><c> a</c><00:06:16.639><c> followup</c>
+
+00:06:17.150 --> 00:06:17.160 align:start position:0%
+here now if I going to ask a followup
+ 
+
+00:06:17.160 --> 00:06:19.110 align:start position:0%
+here now if I going to ask a followup
+question<00:06:17.800><c> what's</c><00:06:18.080><c> the</c><00:06:18.479><c> okay</c><00:06:18.599><c> I</c><00:06:18.720><c> ask</c><00:06:18.960><c> what's</c>
+
+00:06:19.110 --> 00:06:19.120 align:start position:0%
+question what's the okay I ask what's
+ 
+
+00:06:19.120 --> 00:06:20.950 align:start position:0%
+question what's the okay I ask what's
+the<00:06:19.440><c> and</c><00:06:19.520><c> the</c><00:06:19.599><c> followup</c><00:06:19.960><c> question</c><00:06:20.199><c> is</c><00:06:20.599><c> what</c><00:06:20.759><c> is</c>
+
+00:06:20.950 --> 00:06:20.960 align:start position:0%
+the and the followup question is what is
+ 
+
+00:06:20.960 --> 00:06:22.350 align:start position:0%
+the and the followup question is what is
+it<00:06:21.080><c> is</c><00:06:21.240><c> known</c>
+
+00:06:22.350 --> 00:06:22.360 align:start position:0%
+it is known
+ 
+
+00:06:22.360 --> 00:06:24.710 align:start position:0%
+it is known
+for<00:06:23.360><c> well</c><00:06:23.720><c> it</c><00:06:23.840><c> wouldn't</c><00:06:24.160><c> know</c><00:06:24.400><c> what</c><00:06:24.520><c> I'm</c>
+
+00:06:24.710 --> 00:06:24.720 align:start position:0%
+for well it wouldn't know what I'm
+ 
+
+00:06:24.720 --> 00:06:27.469 align:start position:0%
+for well it wouldn't know what I'm
+referring<00:06:25.080><c> to</c><00:06:25.360><c> when</c><00:06:25.479><c> I</c><00:06:25.639><c> say</c><00:06:26.000><c> it</c><00:06:27.000><c> because</c><00:06:27.360><c> it</c>
+
+00:06:27.469 --> 00:06:27.479 align:start position:0%
+referring to when I say it because it
+ 
+
+00:06:27.479 --> 00:06:29.029 align:start position:0%
+referring to when I say it because it
+doesn't<00:06:27.759><c> have</c><00:06:27.880><c> any</c><00:06:28.039><c> memory</c><00:06:28.479><c> but</c><00:06:28.680><c> because</c><00:06:28.919><c> we</c>
+
+00:06:29.029 --> 00:06:29.039 align:start position:0%
+doesn't have any memory but because we
+ 
+
+00:06:29.039 --> 00:06:31.469 align:start position:0%
+doesn't have any memory but because we
+enabled<00:06:29.440><c> that</c><00:06:29.720><c> with</c><00:06:29.840><c> reddis</c><00:06:30.199><c> as</c><00:06:30.280><c> a</c><00:06:30.479><c> checkpoint</c>
+
+00:06:31.469 --> 00:06:31.479 align:start position:0%
+enabled that with reddis as a checkpoint
+ 
+
+00:06:31.479 --> 00:06:33.510 align:start position:0%
+enabled that with reddis as a checkpoint
+it<00:06:31.639><c> knows</c><00:06:31.919><c> what</c><00:06:32.039><c> I'm</c><00:06:32.199><c> talking</c><00:06:32.560><c> about</c><00:06:33.240><c> and</c>
+
+00:06:33.510 --> 00:06:33.520 align:start position:0%
+it knows what I'm talking about and
+ 
+
+00:06:33.520 --> 00:06:34.950 align:start position:0%
+it knows what I'm talking about and
+because<00:06:33.759><c> I'm</c><00:06:33.919><c> stilling</c><00:06:34.280><c> the</c><00:06:34.400><c> same</c><00:06:34.599><c> threat</c><00:06:34.880><c> it</c>
+
+00:06:34.950 --> 00:06:34.960 align:start position:0%
+because I'm stilling the same threat it
+ 
+
+00:06:34.960 --> 00:06:37.469 align:start position:0%
+because I'm stilling the same threat it
+would<00:06:35.120><c> say</c><00:06:35.319><c> that</c><00:06:35.560><c> oh</c><00:06:36.000><c> New</c><00:06:36.199><c> York</c><00:06:36.479><c> City</c><00:06:37.080><c> is</c><00:06:37.240><c> known</c>
+
+00:06:37.469 --> 00:06:37.479 align:start position:0%
+would say that oh New York City is known
+ 
+
+00:06:37.479 --> 00:06:38.749 align:start position:0%
+would say that oh New York City is known
+for<00:06:37.720><c> this</c><00:06:37.880><c> and</c>
+
+00:06:38.749 --> 00:06:38.759 align:start position:0%
+for this and
+ 
+
+00:06:38.759 --> 00:06:41.270 align:start position:0%
+for this and
+that<00:06:39.759><c> now</c><00:06:40.080><c> let's</c><00:06:40.280><c> go</c><00:06:40.440><c> beyond</c><00:06:40.720><c> just</c><00:06:40.880><c> shortterm</c>
+
+00:06:41.270 --> 00:06:41.280 align:start position:0%
+that now let's go beyond just shortterm
+ 
+
+00:06:41.280 --> 00:06:42.870 align:start position:0%
+that now let's go beyond just shortterm
+memory<00:06:41.560><c> I</c><00:06:41.639><c> want</c><00:06:41.759><c> to</c><00:06:41.919><c> maybe</c><00:06:42.160><c> run</c><00:06:42.440><c> this</c><00:06:42.599><c> agent</c>
+
+00:06:42.870 --> 00:06:42.880 align:start position:0%
+memory I want to maybe run this agent
+ 
+
+00:06:42.880 --> 00:06:44.390 align:start position:0%
+memory I want to maybe run this agent
+tomorrow<00:06:43.319><c> another</c><00:06:43.639><c> time</c><00:06:43.840><c> so</c><00:06:44.000><c> I</c><00:06:44.080><c> want</c><00:06:44.199><c> to</c><00:06:44.280><c> have</c>
+
+00:06:44.390 --> 00:06:44.400 align:start position:0%
+tomorrow another time so I want to have
+ 
+
+00:06:44.400 --> 00:06:46.230 align:start position:0%
+tomorrow another time so I want to have
+this<00:06:44.560><c> long-term</c><00:06:45.039><c> memory</c><00:06:45.319><c> how</c><00:06:45.400><c> can</c><00:06:45.560><c> I</c><00:06:45.720><c> do</c><00:06:45.840><c> it</c>
+
+00:06:46.230 --> 00:06:46.240 align:start position:0%
+this long-term memory how can I do it
+ 
+
+00:06:46.240 --> 00:06:47.589 align:start position:0%
+this long-term memory how can I do it
+for<00:06:46.440><c> longterm</c><00:06:46.800><c> memory</c><00:06:47.039><c> you</c><00:06:47.120><c> can</c><00:06:47.240><c> retrieve</c>
+
+00:06:47.589 --> 00:06:47.599 align:start position:0%
+for longterm memory you can retrieve
+ 
+
+00:06:47.599 --> 00:06:49.070 align:start position:0%
+for longterm memory you can retrieve
+information<00:06:48.080><c> through</c><00:06:48.280><c> semantic</c><00:06:48.680><c> search</c>
+
+00:06:49.070 --> 00:06:49.080 align:start position:0%
+information through semantic search
+ 
+
+00:06:49.080 --> 00:06:51.230 align:start position:0%
+information through semantic search
+that's<00:06:49.319><c> why</c><00:06:49.520><c> I</c><00:06:49.759><c> creating</c><00:06:50.120><c> an</c><00:06:50.280><c> index</c><00:06:50.960><c> and</c><00:06:51.120><c> of</c>
+
+00:06:51.230 --> 00:06:51.240 align:start position:0%
+that's why I creating an index and of
+ 
+
+00:06:51.240 --> 00:06:52.510 align:start position:0%
+that's why I creating an index and of
+course<00:06:51.400><c> you</c><00:06:51.479><c> need</c><00:06:51.639><c> an</c><00:06:51.800><c> embedding</c><00:06:52.160><c> model</c><00:06:52.440><c> you</c>
+
+00:06:52.510 --> 00:06:52.520 align:start position:0%
+course you need an embedding model you
+ 
+
+00:06:52.520 --> 00:06:55.150 align:start position:0%
+course you need an embedding model you
+can<00:06:52.720><c> add</c><00:06:52.919><c> yours</c><00:06:53.800><c> and</c><00:06:54.000><c> then</c><00:06:54.360><c> distance</c><00:06:54.960><c> type</c>
+
+00:06:55.150 --> 00:06:55.160 align:start position:0%
+can add yours and then distance type
+ 
+
+00:06:55.160 --> 00:06:56.430 align:start position:0%
+can add yours and then distance type
+measurement<00:06:55.520><c> for</c><00:06:55.680><c> me</c><00:06:55.840><c> going</c><00:06:55.960><c> to</c><00:06:56.039><c> be</c><00:06:56.199><c> here</c>
+
+00:06:56.430 --> 00:06:56.440 align:start position:0%
+measurement for me going to be here
+ 
+
+00:06:56.440 --> 00:06:58.990 align:start position:0%
+measurement for me going to be here
+cosign<00:06:57.000><c> similarity</c><00:06:58.000><c> and</c><00:06:58.160><c> with</c><00:06:58.400><c> creating</c><00:06:58.840><c> this</c>
+
+00:06:58.990 --> 00:06:59.000 align:start position:0%
+cosign similarity and with creating this
+ 
+
+00:06:59.000 --> 00:07:00.710 align:start position:0%
+cosign similarity and with creating this
+index<00:06:59.599><c> now</c><00:06:59.800><c> with</c><00:06:59.960><c> having</c><00:07:00.199><c> of</c><00:07:00.360><c> course</c><00:07:00.560><c> your</c>
+
+00:07:00.710 --> 00:07:00.720 align:start position:0%
+index now with having of course your
+ 
+
+00:07:00.720 --> 00:07:03.909 align:start position:0%
+index now with having of course your
+choice<00:07:01.000><c> of</c><00:07:01.319><c> model</c><00:07:01.680><c> here</c><00:07:01.960><c> again</c><00:07:02.120><c> I'm</c><00:07:02.240><c> using</c><00:07:02.919><c> CLA</c>
+
+00:07:03.909 --> 00:07:03.919 align:start position:0%
+choice of model here again I'm using CLA
+ 
+
+00:07:03.919 --> 00:07:06.469 align:start position:0%
+choice of model here again I'm using CLA
+I'm<00:07:04.039><c> going</c><00:07:04.199><c> to</c><00:07:04.360><c> say</c><00:07:04.639><c> that</c><00:07:04.919><c> hey</c><00:07:05.759><c> create</c><00:07:06.199><c> this</c>
+
+00:07:06.469 --> 00:07:06.479 align:start position:0%
+I'm going to say that hey create this
+ 
+
+00:07:06.479 --> 00:07:08.710 align:start position:0%
+I'm going to say that hey create this
+function<00:07:07.319><c> that</c><00:07:07.560><c> want</c><00:07:07.680><c> to</c><00:07:07.840><c> call</c><00:07:08.039><c> my</c><00:07:08.199><c> agent</c><00:07:08.520><c> or</c>
+
+00:07:08.710 --> 00:07:08.720 align:start position:0%
+function that want to call my agent or
+ 
+
+00:07:08.720 --> 00:07:10.950 align:start position:0%
+function that want to call my agent or
+model<00:07:09.520><c> but</c><00:07:09.720><c> with</c><00:07:09.919><c> these</c><00:07:10.160><c> configurations</c>
+
+00:07:10.950 --> 00:07:10.960 align:start position:0%
+model but with these configurations
+ 
+
+00:07:10.960 --> 00:07:12.270 align:start position:0%
+model but with these configurations
+first<00:07:11.160><c> you</c><00:07:11.280><c> need</c><00:07:11.400><c> to</c><00:07:11.520><c> know</c><00:07:11.680><c> what's</c><00:07:11.840><c> the</c><00:07:12.000><c> user</c>
+
+00:07:12.270 --> 00:07:12.280 align:start position:0%
+first you need to know what's the user
+ 
+
+00:07:12.280 --> 00:07:15.589 align:start position:0%
+first you need to know what's the user
+ID<00:07:13.199><c> we</c><00:07:13.360><c> need</c><00:07:13.560><c> that</c><00:07:13.680><c> for</c><00:07:13.800><c> the</c><00:07:13.960><c> memory</c><00:07:14.560><c> and</c><00:07:14.720><c> also</c>
+
+00:07:15.589 --> 00:07:15.599 align:start position:0%
+ID we need that for the memory and also
+ 
+
+00:07:15.599 --> 00:07:17.270 align:start position:0%
+ID we need that for the memory and also
+we're<00:07:15.759><c> going</c><00:07:15.840><c> to</c><00:07:16.000><c> create</c><00:07:16.199><c> a</c><00:07:16.360><c> name</c><00:07:16.720><c> space</c><00:07:17.039><c> for</c>
+
+00:07:17.270 --> 00:07:17.280 align:start position:0%
+we're going to create a name space for
+ 
+
+00:07:17.280 --> 00:07:19.070 align:start position:0%
+we're going to create a name space for
+having<00:07:17.520><c> a</c><00:07:17.680><c> long-term</c><00:07:18.160><c> memory</c><00:07:18.599><c> using</c><00:07:18.919><c> that</c>
+
+00:07:19.070 --> 00:07:19.080 align:start position:0%
+having a long-term memory using that
+ 
+
+00:07:19.080 --> 00:07:22.189 align:start position:0%
+having a long-term memory using that
+user<00:07:19.759><c> ID</c><00:07:20.759><c> then</c><00:07:21.240><c> we're</c><00:07:21.440><c> going</c><00:07:21.560><c> to</c><00:07:21.680><c> search</c>
+
+00:07:22.189 --> 00:07:22.199 align:start position:0%
+user ID then we're going to search
+ 
+
+00:07:22.199 --> 00:07:24.029 align:start position:0%
+user ID then we're going to search
+anything<00:07:22.599><c> that</c><00:07:22.759><c> we</c><00:07:22.960><c> have</c><00:07:23.160><c> about</c><00:07:23.479><c> that</c><00:07:23.680><c> user</c>
+
+00:07:24.029 --> 00:07:24.039 align:start position:0%
+anything that we have about that user
+ 
+
+00:07:24.039 --> 00:07:26.710 align:start position:0%
+anything that we have about that user
+from<00:07:24.199><c> the</c><00:07:24.479><c> past</c><00:07:25.160><c> to</c><00:07:25.440><c> create</c><00:07:25.800><c> that</c><00:07:26.080><c> information</c>
+
+00:07:26.710 --> 00:07:26.720 align:start position:0%
+from the past to create that information
+ 
+
+00:07:26.720 --> 00:07:28.670 align:start position:0%
+from the past to create that information
+of<00:07:26.960><c> historical</c><00:07:27.479><c> long-term</c><00:07:27.879><c> memory</c><00:07:28.319><c> and</c><00:07:28.560><c> give</c>
+
+00:07:28.670 --> 00:07:28.680 align:start position:0%
+of historical long-term memory and give
+ 
+
+00:07:28.680 --> 00:07:31.670 align:start position:0%
+of historical long-term memory and give
+it<00:07:28.879><c> as</c><00:07:29.000><c> a</c><00:07:29.160><c> system</c><00:07:29.639><c> message</c><00:07:29.960><c> to</c><00:07:30.199><c> my</c><00:07:30.759><c> prompt</c><00:07:31.440><c> so</c>
+
+00:07:31.670 --> 00:07:31.680 align:start position:0%
+it as a system message to my prompt so
+ 
+
+00:07:31.680 --> 00:07:33.110 align:start position:0%
+it as a system message to my prompt so
+now<00:07:31.879><c> my</c><00:07:32.039><c> language</c><00:07:32.360><c> model</c><00:07:32.639><c> knows</c><00:07:32.919><c> some</c>
+
+00:07:33.110 --> 00:07:33.120 align:start position:0%
+now my language model knows some
+ 
+
+00:07:33.120 --> 00:07:34.950 align:start position:0%
+now my language model knows some
+information<00:07:33.680><c> about</c><00:07:33.960><c> past</c><00:07:34.240><c> because</c><00:07:34.599><c> retrieve</c>
+
+00:07:34.950 --> 00:07:34.960 align:start position:0%
+information about past because retrieve
+ 
+
+00:07:34.960 --> 00:07:37.309 align:start position:0%
+information about past because retrieve
+from<00:07:35.479><c> and</c><00:07:35.599><c> give</c><00:07:35.759><c> it</c><00:07:35.960><c> back</c><00:07:36.120><c> to</c><00:07:36.599><c> to</c><00:07:36.759><c> the</c><00:07:36.919><c> model</c><00:07:37.199><c> in</c>
+
+00:07:37.309 --> 00:07:37.319 align:start position:0%
+from and give it back to to the model in
+ 
+
+00:07:37.319 --> 00:07:40.230 align:start position:0%
+from and give it back to to the model in
+the<00:07:37.840><c> system</c><00:07:38.319><c> message</c><00:07:39.319><c> and</c><00:07:39.520><c> then</c><00:07:39.840><c> I</c><00:07:39.960><c> going</c><00:07:40.080><c> to</c>
+
+00:07:40.230 --> 00:07:40.240 align:start position:0%
+the system message and then I going to
+ 
+
+00:07:40.240 --> 00:07:42.510 align:start position:0%
+the system message and then I going to
+say<00:07:40.440><c> that</c><00:07:40.639><c> if</c><00:07:41.080><c> at</c><00:07:41.319><c> any</c><00:07:41.560><c> part</c><00:07:41.759><c> of</c><00:07:41.879><c> the</c><00:07:42.039><c> chat</c>
+
+00:07:42.510 --> 00:07:42.520 align:start position:0%
+say that if at any part of the chat
+ 
+
+00:07:42.520 --> 00:07:44.149 align:start position:0%
+say that if at any part of the chat
+today<00:07:42.879><c> tomorrow</c><00:07:43.319><c> another</c><00:07:43.599><c> time</c><00:07:43.759><c> you</c><00:07:43.879><c> see</c><00:07:44.039><c> the</c>
+
+00:07:44.149 --> 00:07:44.159 align:start position:0%
+today tomorrow another time you see the
+ 
+
+00:07:44.159 --> 00:07:48.350 align:start position:0%
+today tomorrow another time you see the
+word<00:07:44.879><c> remember</c><00:07:45.879><c> you</c><00:07:46.000><c> need</c><00:07:46.199><c> to</c><00:07:46.879><c> put</c><00:07:47.360><c> that</c>
+
+00:07:48.350 --> 00:07:48.360 align:start position:0%
+word remember you need to put that
+ 
+
+00:07:48.360 --> 00:07:50.710 align:start position:0%
+word remember you need to put that
+information<00:07:49.240><c> inside</c><00:07:49.560><c> the</c><00:07:49.680><c> longterm</c><00:07:50.080><c> memory</c>
+
+00:07:50.710 --> 00:07:50.720 align:start position:0%
+information inside the longterm memory
+ 
+
+00:07:50.720 --> 00:07:52.430 align:start position:0%
+information inside the longterm memory
+it's<00:07:50.840><c> a</c><00:07:51.039><c> very</c><00:07:51.199><c> simple</c><00:07:51.560><c> example</c><00:07:51.879><c> you</c><00:07:52.000><c> can</c><00:07:52.159><c> have</c>
+
+00:07:52.430 --> 00:07:52.440 align:start position:0%
+it's a very simple example you can have
+ 
+
+00:07:52.440 --> 00:07:54.149 align:start position:0%
+it's a very simple example you can have
+that<00:07:52.639><c> even</c><00:07:52.919><c> more</c><00:07:53.159><c> complex</c><00:07:53.639><c> but</c><00:07:53.800><c> here's</c><00:07:54.000><c> just</c>
+
+00:07:54.149 --> 00:07:54.159 align:start position:0%
+that even more complex but here's just
+ 
+
+00:07:54.159 --> 00:07:56.589 align:start position:0%
+that even more complex but here's just
+an<00:07:54.319><c> example</c><00:07:55.240><c> to</c><00:07:55.400><c> show</c><00:07:55.599><c> you</c><00:07:55.960><c> how</c><00:07:56.120><c> you</c><00:07:56.199><c> can</c><00:07:56.440><c> have</c>
+
+00:07:56.589 --> 00:07:56.599 align:start position:0%
+an example to show you how you can have
+ 
+
+00:07:56.599 --> 00:07:58.230 align:start position:0%
+an example to show you how you can have
+some<00:07:56.840><c> information</c><00:07:57.360><c> suddenly</c><00:07:57.840><c> within</c><00:07:58.080><c> your</c>
+
+00:07:58.230 --> 00:07:58.240 align:start position:0%
+some information suddenly within your
+ 
+
+00:07:58.240 --> 00:08:00.270 align:start position:0%
+some information suddenly within your
+chat<00:07:58.479><c> or</c><00:07:58.639><c> interaction</c><00:07:59.039><c> of</c><00:07:59.159><c> agent</c><00:07:59.800><c> is</c><00:07:59.919><c> stored</c>
+
+00:08:00.270 --> 00:08:00.280 align:start position:0%
+chat or interaction of agent is stored
+ 
+
+00:08:00.280 --> 00:08:02.510 align:start position:0%
+chat or interaction of agent is stored
+as<00:08:00.400><c> your</c><00:08:00.560><c> long-term</c><00:08:00.960><c> memory</c><00:08:01.960><c> then</c><00:08:02.080><c> I</c><00:08:02.199><c> going</c><00:08:02.319><c> to</c>
+
+00:08:02.510 --> 00:08:02.520 align:start position:0%
+as your long-term memory then I going to
+ 
+
+00:08:02.520 --> 00:08:04.390 align:start position:0%
+as your long-term memory then I going to
+invoke<00:08:02.879><c> the</c><00:08:03.000><c> model</c><00:08:03.479><c> with</c><00:08:03.680><c> having</c><00:08:03.960><c> that</c><00:08:04.120><c> system</c>
+
+00:08:04.390 --> 00:08:04.400 align:start position:0%
+invoke the model with having that system
+ 
+
+00:08:04.400 --> 00:08:06.309 align:start position:0%
+invoke the model with having that system
+Mage<00:08:04.800><c> that</c><00:08:05.000><c> has</c><00:08:05.199><c> memory</c><00:08:05.560><c> information</c><00:08:06.120><c> and</c>
+
+00:08:06.309 --> 00:08:06.319 align:start position:0%
+Mage that has memory information and
+ 
+
+00:08:06.319 --> 00:08:08.830 align:start position:0%
+Mage that has memory information and
+retrieve<00:08:06.800><c> the</c><00:08:07.000><c> response</c><00:08:07.520><c> back</c><00:08:08.159><c> so</c><00:08:08.479><c> let's</c><00:08:08.680><c> give</c>
+
+00:08:08.830 --> 00:08:08.840 align:start position:0%
+retrieve the response back so let's give
+ 
+
+00:08:08.840 --> 00:08:11.430 align:start position:0%
+retrieve the response back so let's give
+it<00:08:08.919><c> a</c><00:08:09.080><c> try</c><00:08:09.919><c> uh</c><00:08:10.159><c> again</c><00:08:10.520><c> I'm</c><00:08:10.639><c> using</c><00:08:10.960><c> redis</c><00:08:11.319><c> and</c>
+
+00:08:11.430 --> 00:08:11.440 align:start position:0%
+it a try uh again I'm using redis and
+ 
+
+00:08:11.440 --> 00:08:13.430 align:start position:0%
+it a try uh again I'm using redis and
+checkpoint<00:08:11.840><c> I</c><00:08:12.000><c> created</c><00:08:12.400><c> to</c><00:08:12.680><c> compile</c><00:08:13.120><c> that</c>
+
+00:08:13.430 --> 00:08:13.440 align:start position:0%
+checkpoint I created to compile that
+ 
+
+00:08:13.440 --> 00:08:16.189 align:start position:0%
+checkpoint I created to compile that
+graph<00:08:14.120><c> because</c><00:08:14.360><c> I'm</c><00:08:14.479><c> using</c><00:08:14.720><c> L</c><00:08:15.000><c> graph</c><00:08:15.800><c> and</c><00:08:16.000><c> here</c>
+
+00:08:16.189 --> 00:08:16.199 align:start position:0%
+graph because I'm using L graph and here
+ 
+
+00:08:16.199 --> 00:08:17.909 align:start position:0%
+graph because I'm using L graph and here
+I'm<00:08:16.319><c> going</c><00:08:16.479><c> to</c><00:08:16.599><c> say</c><00:08:16.800><c> that</c><00:08:16.960><c> the</c><00:08:17.080><c> user</c><00:08:17.360><c> ID</c><00:08:17.599><c> is</c><00:08:17.720><c> one</c>
+
+00:08:17.909 --> 00:08:17.919 align:start position:0%
+I'm going to say that the user ID is one
+ 
+
+00:08:17.919 --> 00:08:19.950 align:start position:0%
+I'm going to say that the user ID is one
+let's<00:08:18.080><c> say</c><00:08:18.199><c> here</c><00:08:18.440><c> Bob</c><00:08:19.000><c> For</c><00:08:19.240><c> Thread</c><00:08:19.560><c> ID</c><00:08:19.840><c> which</c>
+
+00:08:19.950 --> 00:08:19.960 align:start position:0%
+let's say here Bob For Thread ID which
+ 
+
+00:08:19.960 --> 00:08:22.749 align:start position:0%
+let's say here Bob For Thread ID which
+is<00:08:20.080><c> today</c><00:08:20.520><c> I'm</c><00:08:20.720><c> interacting</c><00:08:21.280><c> with</c><00:08:21.479><c> this</c><00:08:21.759><c> agent</c>
+
+00:08:22.749 --> 00:08:22.759 align:start position:0%
+is today I'm interacting with this agent
+ 
+
+00:08:22.759 --> 00:08:24.790 align:start position:0%
+is today I'm interacting with this agent
+and<00:08:22.879><c> I'm</c><00:08:23.000><c> going</c><00:08:23.120><c> to</c><00:08:23.240><c> say</c><00:08:23.520><c> that</c><00:08:24.199><c> remember</c><00:08:24.639><c> my</c>
+
+00:08:24.790 --> 00:08:24.800 align:start position:0%
+and I'm going to say that remember my
+ 
+
+00:08:24.800 --> 00:08:26.710 align:start position:0%
+and I'm going to say that remember my
+name<00:08:24.960><c> is</c><00:08:25.159><c> Bob</c><00:08:25.560><c> because</c><00:08:25.879><c> that</c><00:08:26.039><c> word</c><00:08:26.280><c> remember</c>
+
+00:08:26.710 --> 00:08:26.720 align:start position:0%
+name is Bob because that word remember
+ 
+
+00:08:26.720 --> 00:08:28.309 align:start position:0%
+name is Bob because that word remember
+has<00:08:26.840><c> been</c><00:08:27.000><c> used</c><00:08:27.400><c> this</c><00:08:27.599><c> going</c><00:08:27.720><c> to</c><00:08:27.879><c> go</c><00:08:28.039><c> to</c><00:08:28.199><c> the</c>
+
+00:08:28.309 --> 00:08:28.319 align:start position:0%
+has been used this going to go to the
+ 
+
+00:08:28.319 --> 00:08:30.270 align:start position:0%
+has been used this going to go to the
+long-term<00:08:28.840><c> memory</c><00:08:29.319><c> and</c><00:08:29.639><c> in</c><00:08:29.759><c> my</c><00:08:29.879><c> age</c><00:08:30.080><c> I'm</c><00:08:30.199><c> going</c>
+
+00:08:30.270 --> 00:08:30.280 align:start position:0%
+long-term memory and in my age I'm going
+ 
+
+00:08:30.280 --> 00:08:32.670 align:start position:0%
+long-term memory and in my age I'm going
+to<00:08:30.400><c> say</c><00:08:30.560><c> that</c><00:08:30.759><c> yeah</c><00:08:30.879><c> I'll</c><00:08:31.080><c> remember</c><00:08:31.520><c> that</c><00:08:32.399><c> now</c>
+
+00:08:32.670 --> 00:08:32.680 align:start position:0%
+to say that yeah I'll remember that now
+ 
+
+00:08:32.680 --> 00:08:34.589 align:start position:0%
+to say that yeah I'll remember that now
+tomorrow<00:08:33.279><c> for</c><00:08:33.519><c> the</c><00:08:33.680><c> same</c><00:08:33.959><c> person</c><00:08:34.399><c> but</c>
+
+00:08:34.589 --> 00:08:34.599 align:start position:0%
+tomorrow for the same person but
+ 
+
+00:08:34.599 --> 00:08:37.029 align:start position:0%
+tomorrow for the same person but
+tomorrow<00:08:35.120><c> it's</c><00:08:35.320><c> another</c><00:08:35.719><c> threat</c><00:08:36.039><c> ID</c><00:08:36.760><c> if</c><00:08:36.880><c> I'm</c>
+
+00:08:37.029 --> 00:08:37.039 align:start position:0%
+tomorrow it's another threat ID if I'm
+ 
+
+00:08:37.039 --> 00:08:38.509 align:start position:0%
+tomorrow it's another threat ID if I'm
+going<00:08:37.120><c> to</c><00:08:37.240><c> ask</c><00:08:37.479><c> what's</c><00:08:37.680><c> my</c><00:08:37.839><c> name</c><00:08:38.200><c> it</c><00:08:38.320><c> will</c>
+
+00:08:38.509 --> 00:08:38.519 align:start position:0%
+going to ask what's my name it will
+ 
+
+00:08:38.519 --> 00:08:40.310 align:start position:0%
+going to ask what's my name it will
+retrieve<00:08:38.919><c> that</c><00:08:39.080><c> from</c><00:08:39.279><c> memory</c><00:08:39.599><c> and</c><00:08:39.839><c> tell</c><00:08:40.080><c> tell</c>
+
+00:08:40.310 --> 00:08:40.320 align:start position:0%
+retrieve that from memory and tell tell
+ 
+
+00:08:40.320 --> 00:08:42.110 align:start position:0%
+retrieve that from memory and tell tell
+that<00:08:40.440><c> your</c><00:08:40.560><c> name</c><00:08:40.719><c> is</c><00:08:40.880><c> Bob</c><00:08:41.519><c> so</c><00:08:41.680><c> you</c><00:08:41.800><c> see</c><00:08:42.000><c> that</c>
+
+00:08:42.110 --> 00:08:42.120 align:start position:0%
+that your name is Bob so you see that
+ 
+
+00:08:42.120 --> 00:08:43.509 align:start position:0%
+that your name is Bob so you see that
+it's<00:08:42.240><c> a</c><00:08:42.360><c> long</c><00:08:42.560><c> time</c><00:08:42.719><c> memory</c><00:08:43.000><c> it</c><00:08:43.080><c> goes</c><00:08:43.240><c> beyond</c>
+
+00:08:43.509 --> 00:08:43.519 align:start position:0%
+it's a long time memory it goes beyond
+ 
+
+00:08:43.519 --> 00:08:44.910 align:start position:0%
+it's a long time memory it goes beyond
+just<00:08:43.640><c> the</c><00:08:43.760><c> current</c><00:08:44.039><c> threat</c><00:08:44.399><c> it's</c><00:08:44.600><c> it's</c><00:08:44.720><c> a</c>
+
+00:08:44.910 --> 00:08:44.920 align:start position:0%
+just the current threat it's it's a
+ 
+
+00:08:44.920 --> 00:08:47.150 align:start position:0%
+just the current threat it's it's a
+cross<00:08:45.240><c> threat</c><00:08:45.959><c> memory</c>
+
+00:08:47.150 --> 00:08:47.160 align:start position:0%
+cross threat memory
+ 
+
+00:08:47.160 --> 00:08:49.110 align:start position:0%
+cross threat memory
+interaction<00:08:48.160><c> but</c><00:08:48.320><c> if</c><00:08:48.440><c> I</c><00:08:48.560><c> going</c><00:08:48.680><c> to</c><00:08:48.800><c> do</c><00:08:48.959><c> the</c>
+
+00:08:49.110 --> 00:08:49.120 align:start position:0%
+interaction but if I going to do the
+ 
+
+00:08:49.120 --> 00:08:50.509 align:start position:0%
+interaction but if I going to do the
+same<00:08:49.320><c> thing</c><00:08:49.480><c> in</c><00:08:49.640><c> another</c><00:08:49.920><c> thread</c><00:08:50.160><c> let's</c><00:08:50.320><c> say</c>
+
+00:08:50.509 --> 00:08:50.519 align:start position:0%
+same thing in another thread let's say
+ 
+
+00:08:50.519 --> 00:08:52.509 align:start position:0%
+same thing in another thread let's say
+third<00:08:50.839><c> day</c><00:08:51.320><c> but</c><00:08:51.440><c> for</c><00:08:51.640><c> another</c><00:08:51.959><c> user</c><00:08:52.320><c> this</c><00:08:52.399><c> is</c>
+
+00:08:52.509 --> 00:08:52.519 align:start position:0%
+third day but for another user this is
+ 
+
+00:08:52.519 --> 00:08:54.389 align:start position:0%
+third day but for another user this is
+not<00:08:52.720><c> Bob</c><00:08:52.959><c> anymore</c><00:08:53.160><c> it's</c><00:08:53.279><c> user</c><00:08:53.519><c> number</c><00:08:53.760><c> two</c><00:08:54.279><c> and</c>
+
+00:08:54.389 --> 00:08:54.399 align:start position:0%
+not Bob anymore it's user number two and
+ 
+
+00:08:54.399 --> 00:08:55.590 align:start position:0%
+not Bob anymore it's user number two and
+I'm<00:08:54.519><c> going</c><00:08:54.600><c> to</c><00:08:54.760><c> ask</c><00:08:54.920><c> the</c><00:08:55.040><c> same</c><00:08:55.279><c> question</c>
+
+00:08:55.590 --> 00:08:55.600 align:start position:0%
+I'm going to ask the same question
+ 
+
+00:08:55.600 --> 00:08:58.630 align:start position:0%
+I'm going to ask the same question
+what's<00:08:55.800><c> my</c><00:08:56.000><c> name</c><00:08:56.560><c> it</c><00:08:56.720><c> doesn't</c><00:08:56.959><c> know</c><00:08:57.640><c> anything</c>
+
+00:08:58.630 --> 00:08:58.640 align:start position:0%
+what's my name it doesn't know anything
+ 
+
+00:08:58.640 --> 00:09:00.910 align:start position:0%
+what's my name it doesn't know anything
+so<00:08:59.120><c> that</c><00:08:59.519><c> was</c><00:08:59.600><c> a</c><00:08:59.720><c> quick</c><00:08:59.880><c> overview</c><00:09:00.360><c> of</c><00:09:00.640><c> how</c><00:09:00.800><c> you</c>
+
+00:09:00.910 --> 00:09:00.920 align:start position:0%
+so that was a quick overview of how you
+ 
+
+00:09:00.920 --> 00:09:02.310 align:start position:0%
+so that was a quick overview of how you
+can<00:09:01.160><c> have</c><00:09:01.399><c> first</c><00:09:01.600><c> of</c><00:09:01.720><c> all</c><00:09:01.920><c> longterm</c>
+
+00:09:02.310 --> 00:09:02.320 align:start position:0%
+can have first of all longterm
+ 
+
+00:09:02.320 --> 00:09:03.710 align:start position:0%
+can have first of all longterm
+short-term<00:09:02.720><c> memory</c><00:09:03.040><c> what</c><00:09:03.120><c> is</c><00:09:03.200><c> the</c><00:09:03.360><c> definition</c>
+
+00:09:03.710 --> 00:09:03.720 align:start position:0%
+short-term memory what is the definition
+ 
+
+00:09:03.720 --> 00:09:05.310 align:start position:0%
+short-term memory what is the definition
+of<00:09:03.880><c> that</c><00:09:04.000><c> in</c><00:09:04.120><c> your</c><00:09:04.279><c> agent</c><00:09:04.760><c> it</c><00:09:04.880><c> was</c><00:09:05.079><c> pretty</c>
+
+00:09:05.310 --> 00:09:05.320 align:start position:0%
+of that in your agent it was pretty
+ 
+
+00:09:05.320 --> 00:09:07.949 align:start position:0%
+of that in your agent it was pretty
+simple<00:09:05.600><c> and</c><00:09:05.760><c> straightforward</c><00:09:06.480><c> and</c><00:09:06.959><c> second</c>
+
+00:09:07.949 --> 00:09:07.959 align:start position:0%
+simple and straightforward and second
+ 
+
+00:09:07.959 --> 00:09:09.509 align:start position:0%
+simple and straightforward and second
+okay<00:09:08.079><c> I</c><00:09:08.160><c> need</c><00:09:08.320><c> a</c><00:09:08.440><c> place</c><00:09:08.600><c> to</c><00:09:08.760><c> store</c><00:09:09.000><c> this</c><00:09:09.160><c> memory</c>
+
+00:09:09.509 --> 00:09:09.519 align:start position:0%
+okay I need a place to store this memory
+ 
+
+00:09:09.519 --> 00:09:11.829 align:start position:0%
+okay I need a place to store this memory
+what's<00:09:09.680><c> a</c><00:09:10.000><c> what's</c><00:09:10.160><c> a</c><00:09:10.360><c> good</c><00:09:10.519><c> choice</c><00:09:11.440><c> I</c><00:09:11.519><c> figured</c>
+
+00:09:11.829 --> 00:09:11.839 align:start position:0%
+what's a what's a good choice I figured
+ 
+
+00:09:11.839 --> 00:09:13.910 align:start position:0%
+what's a what's a good choice I figured
+out<00:09:11.959><c> that</c><00:09:12.120><c> actually</c><00:09:12.399><c> R</c><00:09:12.720><c> is</c><00:09:12.880><c> pretty</c><00:09:13.160><c> good</c><00:09:13.360><c> one</c>
+
+00:09:13.910 --> 00:09:13.920 align:start position:0%
+out that actually R is pretty good one
+ 
+
+00:09:13.920 --> 00:09:15.949 align:start position:0%
+out that actually R is pretty good one
+when<00:09:14.079><c> we</c><00:09:14.200><c> talk</c><00:09:14.440><c> about</c><00:09:14.680><c> memory</c><00:09:15.040><c> in</c><00:09:15.160><c> general</c><00:09:15.560><c> red</c>
+
+00:09:15.949 --> 00:09:15.959 align:start position:0%
+when we talk about memory in general red
+ 
+
+00:09:15.959 --> 00:09:18.230 align:start position:0%
+when we talk about memory in general red
+naturally<00:09:16.480><c> comes</c><00:09:16.680><c> to</c><00:09:16.800><c> our</c><00:09:16.959><c> mind</c><00:09:17.920><c> and</c><00:09:18.120><c> you</c>
+
+00:09:18.230 --> 00:09:18.240 align:start position:0%
+naturally comes to our mind and you
+ 
+
+00:09:18.240 --> 00:09:20.269 align:start position:0%
+naturally comes to our mind and you
+might<00:09:18.440><c> already</c><00:09:18.680><c> be</c><00:09:18.800><c> familiar</c><00:09:19.200><c> with</c><00:09:19.320><c> redis</c><00:09:19.880><c> as</c>
+
+00:09:20.269 --> 00:09:20.279 align:start position:0%
+might already be familiar with redis as
+ 
+
+00:09:20.279 --> 00:09:22.230 align:start position:0%
+might already be familiar with redis as
+online<00:09:20.760><c> feature</c><00:09:21.160><c> store</c><00:09:21.480><c> for</c><00:09:21.600><c> your</c><00:09:21.839><c> classical</c>
+
+00:09:22.230 --> 00:09:22.240 align:start position:0%
+online feature store for your classical
+ 
+
+00:09:22.240 --> 00:09:24.190 align:start position:0%
+online feature store for your classical
+machine<00:09:22.560><c> learning</c><00:09:22.959><c> applications</c><00:09:23.959><c> and</c><00:09:24.079><c> I</c>
+
+00:09:24.190 --> 00:09:24.200 align:start position:0%
+machine learning applications and I
+ 
+
+00:09:24.200 --> 00:09:26.030 align:start position:0%
+machine learning applications and I
+think<00:09:24.360><c> radius</c><00:09:24.720><c> integration</c><00:09:25.240><c> as</c><00:09:25.360><c> a</c><00:09:25.480><c> memory</c><00:09:25.839><c> for</c>
+
+00:09:26.030 --> 00:09:26.040 align:start position:0%
+think radius integration as a memory for
+ 
+
+00:09:26.040 --> 00:09:28.350 align:start position:0%
+think radius integration as a memory for
+agent<00:09:26.360><c> is</c><00:09:26.480><c> a</c><00:09:26.640><c> certainly</c><00:09:27.040><c> a</c><00:09:27.200><c> scalable</c><00:09:27.720><c> approach</c>
+
+00:09:28.350 --> 00:09:28.360 align:start position:0%
+agent is a certainly a scalable approach
+ 
+
+00:09:28.360 --> 00:09:29.829 align:start position:0%
+agent is a certainly a scalable approach
+and<00:09:28.480><c> I</c><00:09:28.560><c> saw</c><00:09:28.800><c> this</c><00:09:28.920><c> integration</c><00:09:29.440><c> is</c><00:09:29.519><c> there</c><00:09:29.720><c> with</c>
+
+00:09:29.829 --> 00:09:29.839 align:start position:0%
+and I saw this integration is there with
+ 
+
+00:09:29.839 --> 00:09:31.470 align:start position:0%
+and I saw this integration is there with
+langra<00:09:30.320><c> so</c><00:09:30.720><c> good</c><00:09:30.880><c> news</c><00:09:31.079><c> you</c><00:09:31.160><c> don't</c><00:09:31.279><c> need</c><00:09:31.399><c> to</c>
+
+00:09:31.470 --> 00:09:31.480 align:start position:0%
+langra so good news you don't need to
+ 
+
+00:09:31.480 --> 00:09:33.790 align:start position:0%
+langra so good news you don't need to
+quote<00:09:31.720><c> from</c><00:09:31.959><c> scratch</c><00:09:32.920><c> I</c><00:09:33.079><c> hope</c><00:09:33.240><c> you</c><00:09:33.399><c> find</c><00:09:33.640><c> this</c>
+
+00:09:33.790 --> 00:09:33.800 align:start position:0%
+quote from scratch I hope you find this
+ 
+
+00:09:33.800 --> 00:09:35.550 align:start position:0%
+quote from scratch I hope you find this
+video<00:09:34.040><c> enjoyable</c><00:09:34.519><c> and</c><00:09:34.680><c> helpful</c><00:09:35.120><c> if</c><00:09:35.320><c> yes</c><00:09:35.519><c> it</c>
+
+00:09:35.550 --> 00:09:35.560 align:start position:0%
+video enjoyable and helpful if yes it
+ 
+
+00:09:35.560 --> 00:09:36.949 align:start position:0%
+video enjoyable and helpful if yes it
+would<00:09:35.680><c> be</c><00:09:35.839><c> very</c><00:09:36.000><c> thankful</c><00:09:36.360><c> if</c><00:09:36.480><c> you</c><00:09:36.600><c> click</c><00:09:36.760><c> on</c>
+
+00:09:36.949 --> 00:09:36.959 align:start position:0%
+would be very thankful if you click on
+ 
+
+00:09:36.959 --> 00:09:38.430 align:start position:0%
+would be very thankful if you click on
+like<00:09:37.120><c> icon</c><00:09:37.480><c> and</c><00:09:37.600><c> make</c><00:09:37.720><c> sure</c><00:09:37.920><c> you</c><00:09:38.040><c> write</c><00:09:38.279><c> down</c>
+
+00:09:38.430 --> 00:09:38.440 align:start position:0%
+like icon and make sure you write down
+ 
+
+00:09:38.440 --> 00:09:39.949 align:start position:0%
+like icon and make sure you write down
+your<00:09:38.600><c> question</c><00:09:39.040><c> thoughts</c><00:09:39.399><c> in</c><00:09:39.640><c> comment</c>
+
+00:09:39.949 --> 00:09:39.959 align:start position:0%
+your question thoughts in comment
+ 
+
+00:09:39.959 --> 00:09:41.870 align:start position:0%
+your question thoughts in comment
+sections<00:09:40.839><c> and</c><00:09:41.000><c> by</c><00:09:41.120><c> the</c><00:09:41.240><c> way</c><00:09:41.399><c> all</c><00:09:41.519><c> the</c><00:09:41.640><c> codes</c>
+
+00:09:41.870 --> 00:09:41.880 align:start position:0%
+sections and by the way all the codes
+ 
+
+00:09:41.880 --> 00:09:43.190 align:start position:0%
+sections and by the way all the codes
+that<00:09:42.000><c> I</c><00:09:42.120><c> showed</c><00:09:42.399><c> you</c><00:09:42.560><c> is</c><00:09:42.760><c> added</c><00:09:43.000><c> to</c><00:09:43.079><c> the</c>
+
+00:09:43.190 --> 00:09:43.200 align:start position:0%
+that I showed you is added to the
+ 
+
+00:09:43.200 --> 00:09:45.630 align:start position:0%
+that I showed you is added to the
+Discord<00:09:43.600><c> channel</c><00:09:44.000><c> in</c><00:09:44.200><c> the</c><00:09:44.399><c> reference</c><00:09:44.880><c> section</c>
+
+00:09:45.630 --> 00:09:45.640 align:start position:0%
+Discord channel in the reference section
+ 
+
+00:09:45.640 --> 00:09:47.190 align:start position:0%
+Discord channel in the reference section
+and<00:09:45.760><c> the</c><00:09:45.880><c> Discord</c><00:09:46.240><c> Channel</c><00:09:46.519><c> link</c><00:09:46.720><c> is</c><00:09:46.839><c> added</c><00:09:47.079><c> to</c>
+
+00:09:47.190 --> 00:09:47.200 align:start position:0%
+and the Discord Channel link is added to
+ 
+
+00:09:47.200 --> 00:09:48.949 align:start position:0%
+and the Discord Channel link is added to
+the<00:09:47.320><c> video</c><00:09:47.560><c> description</c><00:09:48.000><c> below</c><00:09:48.480><c> all</c><00:09:48.640><c> right</c>
+
+00:09:48.949 --> 00:09:48.959 align:start position:0%
+the video description below all right
+ 
+
+00:09:48.959 --> 00:09:50.720 align:start position:0%
+the video description below all right
+thank<00:09:49.120><c> you</c><00:09:49.240><c> so</c><00:09:49.440><c> much</c>
+
+00:09:50.720 --> 00:09:50.730 align:start position:0%
+thank you so much
+ 
+
+00:09:50.730 --> 00:10:05.240 align:start position:0%
+thank you so much
+[Music]
+
